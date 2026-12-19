@@ -1,0 +1,937 @@
+symbol,tf,period,reading,window,zone,expiry,trades,ties,win%,±2se%,EV@80%,EV@85%,EV@92%
+BTCUSDT,1min,all,std,0,False,1,9299,418,51.801,1.036,-0.068,-0.042,-0.005
+BTCUSDT,1min,all,std,0,False,2,9535,182,51.337,1.024,-0.076,-0.05,-0.014
+BTCUSDT,1min,all,std,0,False,3,9603,114,50.724,1.02,-0.087,-0.062,-0.026
+BTCUSDT,1min,all,std,0,False,5,9681,36,50.108,1.016,-0.098,-0.073,-0.038
+BTCUSDT,1min,all,std,0,True,1,4684,244,52.541,1.459,-0.054,-0.028,0.009
+BTCUSDT,1min,all,std,0,True,2,4820,108,51.66,1.44,-0.07,-0.044,-0.008
+BTCUSDT,1min,all,std,0,True,3,4867,61,52.085,1.432,-0.062,-0.036,0.0
+BTCUSDT,1min,all,std,0,True,5,4910,18,51.446,1.427,-0.074,-0.048,-0.012
+BTCUSDT,1min,all,std,1,False,1,26009,1028,51.182,0.62,-0.079,-0.053,-0.017
+BTCUSDT,1min,all,std,1,False,2,26617,420,50.385,0.613,-0.093,-0.068,-0.033
+BTCUSDT,1min,all,std,1,False,3,26802,235,50.052,0.611,-0.099,-0.074,-0.039
+BTCUSDT,1min,all,std,1,False,5,26949,88,50.106,0.609,-0.098,-0.073,-0.038
+BTCUSDT,1min,all,std,1,True,1,13563,597,51.22,0.858,-0.078,-0.052,-0.017
+BTCUSDT,1min,all,std,1,True,2,13912,248,50.776,0.848,-0.086,-0.061,-0.025
+BTCUSDT,1min,all,std,1,True,3,14013,147,51.26,0.844,-0.077,-0.052,-0.016
+BTCUSDT,1min,all,std,1,True,5,14107,53,51.528,0.842,-0.073,-0.047,-0.011
+BTCUSDT,1min,all,std,2,False,1,40784,1503,51.42,0.495,-0.074,-0.049,-0.013
+BTCUSDT,1min,all,std,2,False,2,41642,645,50.584,0.49,-0.089,-0.064,-0.029
+BTCUSDT,1min,all,std,2,False,3,41943,344,50.395,0.488,-0.093,-0.068,-0.032
+BTCUSDT,1min,all,std,2,False,5,42146,141,50.427,0.487,-0.092,-0.067,-0.032
+BTCUSDT,1min,all,std,2,True,1,24155,956,51.704,0.643,-0.069,-0.043,-0.007
+BTCUSDT,1min,all,std,2,True,2,24714,397,51.218,0.636,-0.078,-0.052,-0.017
+BTCUSDT,1min,all,std,2,True,3,24886,225,51.587,0.634,-0.071,-0.046,-0.01
+BTCUSDT,1min,all,std,2,True,5,25025,86,51.752,0.632,-0.068,-0.043,-0.006
+BTCUSDT,1min,all,fast,0,False,1,5288,149,50.435,1.375,-0.092,-0.067,-0.032
+BTCUSDT,1min,all,fast,0,False,2,5388,49,49.852,1.362,-0.103,-0.078,-0.043
+BTCUSDT,1min,all,fast,0,False,3,5401,36,48.528,1.36,-0.126,-0.102,-0.068
+BTCUSDT,1min,all,fast,0,False,5,5417,20,49.142,1.358,-0.115,-0.091,-0.056
+BTCUSDT,1min,all,fast,0,True,1,2304,55,52.257,2.081,-0.059,-0.033,0.003
+BTCUSDT,1min,all,fast,0,True,2,2337,22,51.305,2.068,-0.077,-0.051,-0.015
+BTCUSDT,1min,all,fast,0,True,3,2341,18,50.961,2.066,-0.083,-0.057,-0.022
+BTCUSDT,1min,all,fast,0,True,5,2347,12,49.766,2.064,-0.104,-0.079,-0.044
+BTCUSDT,1min,all,fast,1,False,1,25122,712,50.119,0.631,-0.098,-0.073,-0.038
+BTCUSDT,1min,all,fast,1,False,2,25562,272,49.542,0.625,-0.108,-0.083,-0.049
+BTCUSDT,1min,all,fast,1,False,3,25665,168,49.172,0.624,-0.115,-0.09,-0.056
+BTCUSDT,1min,all,fast,1,False,5,25758,75,49.441,0.623,-0.11,-0.085,-0.051
+BTCUSDT,1min,all,fast,1,True,1,9447,259,51.328,1.028,-0.076,-0.05,-0.014
+BTCUSDT,1min,all,fast,1,True,2,9589,117,50.37,1.021,-0.093,-0.068,-0.033
+BTCUSDT,1min,all,fast,1,True,3,9632,74,50.893,1.019,-0.084,-0.058,-0.023
+BTCUSDT,1min,all,fast,1,True,5,9670,36,50.745,1.017,-0.087,-0.061,-0.026
+BTCUSDT,1min,all,fast,2,False,1,49473,1767,50.149,0.45,-0.097,-0.072,-0.037
+BTCUSDT,1min,all,fast,2,False,2,50527,713,49.611,0.445,-0.107,-0.082,-0.047
+BTCUSDT,1min,all,fast,2,False,3,50807,432,49.416,0.444,-0.111,-0.086,-0.051
+BTCUSDT,1min,all,fast,2,False,5,51063,176,49.543,0.443,-0.108,-0.083,-0.049
+BTCUSDT,1min,all,fast,2,True,1,21090,695,50.863,0.688,-0.084,-0.059,-0.023
+BTCUSDT,1min,all,fast,2,True,2,21490,295,50.0,0.682,-0.1,-0.075,-0.04
+BTCUSDT,1min,all,fast,2,True,3,21608,177,50.639,0.68,-0.089,-0.063,-0.028
+BTCUSDT,1min,all,fast,2,True,5,21705,80,50.707,0.679,-0.087,-0.062,-0.026
+BTCUSDT,1min,all,baseline_call,-1,False,1,253206,10313,49.892,0.199,-0.102,-0.077,-0.042
+BTCUSDT,1min,all,baseline_call,-1,False,2,259019,4499,49.567,0.196,-0.108,-0.083,-0.048
+BTCUSDT,1min,all,baseline_call,-1,False,3,260942,2575,49.483,0.196,-0.109,-0.085,-0.05
+BTCUSDT,1min,all,baseline_call,-1,False,5,262315,1200,49.37,0.195,-0.111,-0.087,-0.052
+BTCUSDT,1min,1st half,std,0,False,1,4608,205,51.107,1.473,-0.08,-0.055,-0.019
+BTCUSDT,1min,1st half,std,0,False,2,4719,94,50.583,1.456,-0.09,-0.064,-0.029
+BTCUSDT,1min,1st half,std,0,False,3,4756,57,50.736,1.45,-0.087,-0.061,-0.026
+BTCUSDT,1min,1st half,std,0,False,5,4790,23,48.998,1.445,-0.118,-0.094,-0.059
+BTCUSDT,1min,1st half,std,0,True,1,2382,121,50.84,2.049,-0.085,-0.059,-0.024
+BTCUSDT,1min,1st half,std,0,True,2,2444,59,49.836,2.023,-0.103,-0.078,-0.043
+BTCUSDT,1min,1st half,std,0,True,3,2473,30,51.476,2.01,-0.073,-0.048,-0.012
+BTCUSDT,1min,1st half,std,0,True,5,2489,14,49.417,2.004,-0.11,-0.086,-0.051
+BTCUSDT,1min,1st half,std,1,False,1,13080,494,50.451,0.874,-0.092,-0.067,-0.031
+BTCUSDT,1min,1st half,std,1,False,2,13361,213,50.071,0.865,-0.099,-0.074,-0.039
+BTCUSDT,1min,1st half,std,1,False,3,13457,117,49.885,0.862,-0.102,-0.077,-0.042
+BTCUSDT,1min,1st half,std,1,False,5,13519,55,49.782,0.86,-0.104,-0.079,-0.044
+BTCUSDT,1min,1st half,std,1,True,1,6880,300,50.392,1.206,-0.093,-0.068,-0.032
+BTCUSDT,1min,1st half,std,1,True,2,7046,134,50.241,1.191,-0.096,-0.071,-0.035
+BTCUSDT,1min,1st half,std,1,True,3,7114,66,50.942,1.185,-0.083,-0.058,-0.022
+BTCUSDT,1min,1st half,std,1,True,5,7148,32,50.755,1.183,-0.086,-0.061,-0.025
+BTCUSDT,1min,1st half,std,2,False,1,20545,756,50.854,0.698,-0.085,-0.059,-0.024
+BTCUSDT,1min,1st half,std,2,False,2,20954,347,50.41,0.691,-0.093,-0.067,-0.032
+BTCUSDT,1min,1st half,std,2,False,3,21116,185,50.365,0.688,-0.093,-0.068,-0.033
+BTCUSDT,1min,1st half,std,2,False,5,21211,89,50.342,0.687,-0.094,-0.069,-0.033
+BTCUSDT,1min,1st half,std,2,True,1,12191,499,51.111,0.905,-0.08,-0.054,-0.019
+BTCUSDT,1min,1st half,std,2,True,2,12469,221,51.055,0.895,-0.081,-0.055,-0.02
+BTCUSDT,1min,1st half,std,2,True,3,12576,114,51.511,0.891,-0.073,-0.047,-0.011
+BTCUSDT,1min,1st half,std,2,True,5,12635,54,51.531,0.889,-0.072,-0.047,-0.011
+BTCUSDT,1min,1st half,fast,0,False,1,2748,76,49.927,1.908,-0.101,-0.076,-0.041
+BTCUSDT,1min,1st half,fast,0,False,2,2796,28,49.106,1.891,-0.116,-0.092,-0.057
+BTCUSDT,1min,1st half,fast,0,False,3,2798,26,48.284,1.889,-0.131,-0.107,-0.073
+BTCUSDT,1min,1st half,fast,0,False,5,2809,15,48.879,1.886,-0.12,-0.096,-0.062
+BTCUSDT,1min,1st half,fast,0,True,1,1226,29,51.06,2.855,-0.081,-0.055,-0.02
+BTCUSDT,1min,1st half,fast,0,True,2,1242,13,49.436,2.837,-0.11,-0.085,-0.051
+BTCUSDT,1min,1st half,fast,0,True,3,1243,12,49.477,2.836,-0.109,-0.085,-0.05
+BTCUSDT,1min,1st half,fast,0,True,5,1247,8,49.318,2.832,-0.112,-0.088,-0.053
+BTCUSDT,1min,1st half,fast,1,False,1,12668,374,50.071,0.888,-0.099,-0.074,-0.039
+BTCUSDT,1min,1st half,fast,1,False,2,12879,163,49.297,0.881,-0.113,-0.088,-0.053
+BTCUSDT,1min,1st half,fast,1,False,3,12944,98,48.957,0.879,-0.119,-0.094,-0.06
+BTCUSDT,1min,1st half,fast,1,False,5,12993,49,49.496,0.877,-0.109,-0.084,-0.05
+BTCUSDT,1min,1st half,fast,1,True,1,4754,139,51.304,1.45,-0.077,-0.051,-0.015
+BTCUSDT,1min,1st half,fast,1,True,2,4826,67,50.041,1.439,-0.099,-0.074,-0.039
+BTCUSDT,1min,1st half,fast,1,True,3,4855,38,50.443,1.435,-0.092,-0.067,-0.031
+BTCUSDT,1min,1st half,fast,1,True,5,4870,23,50.246,1.433,-0.096,-0.07,-0.035
+BTCUSDT,1min,1st half,fast,2,False,1,24789,913,50.268,0.635,-0.095,-0.07,-0.035
+BTCUSDT,1min,1st half,fast,2,False,2,25289,413,49.63,0.629,-0.107,-0.082,-0.047
+BTCUSDT,1min,1st half,fast,2,False,3,25459,243,49.228,0.627,-0.114,-0.089,-0.055
+BTCUSDT,1min,1st half,fast,2,False,5,25584,118,49.461,0.625,-0.11,-0.085,-0.05
+BTCUSDT,1min,1st half,fast,2,True,1,10544,374,50.797,0.974,-0.086,-0.06,-0.025
+BTCUSDT,1min,1st half,fast,2,True,2,10744,174,49.674,0.965,-0.106,-0.081,-0.046
+BTCUSDT,1min,1st half,fast,2,True,3,10820,98,49.954,0.961,-0.101,-0.076,-0.041
+BTCUSDT,1min,1st half,fast,2,True,5,10868,50,50.046,0.959,-0.099,-0.074,-0.039
+BTCUSDT,1min,1st half,baseline_call,-1,False,1,126373,5386,49.918,0.281,-0.101,-0.077,-0.042
+BTCUSDT,1min,1st half,baseline_call,-1,False,2,129244,2514,49.54,0.278,-0.108,-0.084,-0.049
+BTCUSDT,1min,1st half,baseline_call,-1,False,3,130259,1498,49.461,0.277,-0.11,-0.085,-0.05
+BTCUSDT,1min,1st half,baseline_call,-1,False,5,130999,756,49.374,0.276,-0.111,-0.087,-0.052
+BTCUSDT,1min,2nd half,std,0,False,1,4691,213,52.483,1.458,-0.055,-0.029,0.008
+BTCUSDT,1min,2nd half,std,0,False,2,4816,88,52.056,1.44,-0.063,-0.037,-0.001
+BTCUSDT,1min,2nd half,std,0,False,3,4847,57,50.691,1.436,-0.088,-0.062,-0.027
+BTCUSDT,1min,2nd half,std,0,False,5,4891,13,51.196,1.429,-0.078,-0.053,-0.017
+BTCUSDT,1min,2nd half,std,0,True,1,2303,123,54.277,2.076,-0.023,0.004,0.042
+BTCUSDT,1min,2nd half,std,0,True,2,2377,49,53.513,2.046,-0.037,-0.01,0.027
+BTCUSDT,1min,2nd half,std,0,True,3,2395,31,52.693,2.04,-0.052,-0.025,0.012
+BTCUSDT,1min,2nd half,std,0,True,5,2422,4,53.551,2.027,-0.036,-0.009,0.028
+BTCUSDT,1min,2nd half,std,1,False,1,12927,534,51.93,0.879,-0.065,-0.039,-0.003
+BTCUSDT,1min,2nd half,std,1,False,2,13254,207,50.702,0.869,-0.087,-0.062,-0.027
+BTCUSDT,1min,2nd half,std,1,False,3,13343,118,50.214,0.866,-0.096,-0.071,-0.036
+BTCUSDT,1min,2nd half,std,1,False,5,13428,33,50.439,0.863,-0.092,-0.067,-0.032
+BTCUSDT,1min,2nd half,std,1,True,1,6682,297,52.08,1.222,-0.063,-0.037,-0.0
+BTCUSDT,1min,2nd half,std,1,True,2,6865,114,51.318,1.207,-0.076,-0.051,-0.015
+BTCUSDT,1min,2nd half,std,1,True,3,6898,81,51.58,1.203,-0.072,-0.046,-0.01
+BTCUSDT,1min,2nd half,std,1,True,5,6958,21,52.328,1.198,-0.058,-0.032,0.005
+BTCUSDT,1min,2nd half,std,2,False,1,20236,747,51.996,0.702,-0.064,-0.038,-0.002
+BTCUSDT,1min,2nd half,std,2,False,2,20685,298,50.757,0.695,-0.086,-0.061,-0.025
+BTCUSDT,1min,2nd half,std,2,False,3,20824,159,50.418,0.693,-0.092,-0.067,-0.032
+BTCUSDT,1min,2nd half,std,2,False,5,20931,52,50.518,0.691,-0.091,-0.065,-0.03
+BTCUSDT,1min,2nd half,std,2,True,1,11962,457,52.307,0.913,-0.058,-0.032,0.004
+BTCUSDT,1min,2nd half,std,2,True,2,12243,176,51.376,0.903,-0.075,-0.05,-0.014
+BTCUSDT,1min,2nd half,std,2,True,3,12308,111,51.657,0.901,-0.07,-0.044,-0.008
+BTCUSDT,1min,2nd half,std,2,True,5,12387,32,51.982,0.898,-0.064,-0.038,-0.002
+BTCUSDT,1min,2nd half,fast,0,False,1,2538,73,51.024,1.985,-0.082,-0.056,-0.02
+BTCUSDT,1min,2nd half,fast,0,False,2,2590,21,50.656,1.965,-0.088,-0.063,-0.027
+BTCUSDT,1min,2nd half,fast,0,False,3,2601,10,48.827,1.96,-0.121,-0.097,-0.063
+BTCUSDT,1min,2nd half,fast,0,False,5,2606,5,49.424,1.959,-0.11,-0.086,-0.051
+BTCUSDT,1min,2nd half,fast,0,True,1,1077,26,53.668,3.039,-0.034,-0.007,0.03
+BTCUSDT,1min,2nd half,fast,0,True,2,1094,9,53.382,3.016,-0.039,-0.012,0.025
+BTCUSDT,1min,2nd half,fast,0,True,3,1097,6,52.689,3.015,-0.052,-0.025,0.012
+BTCUSDT,1min,2nd half,fast,0,True,5,1099,4,50.227,3.016,-0.096,-0.071,-0.036
+BTCUSDT,1min,2nd half,fast,1,False,1,12452,338,50.177,0.896,-0.097,-0.072,-0.037
+BTCUSDT,1min,2nd half,fast,1,False,2,12681,109,49.799,0.888,-0.104,-0.079,-0.044
+BTCUSDT,1min,2nd half,fast,1,False,3,12719,70,49.406,0.887,-0.111,-0.086,-0.051
+BTCUSDT,1min,2nd half,fast,1,False,5,12763,26,49.393,0.885,-0.111,-0.086,-0.052
+BTCUSDT,1min,2nd half,fast,1,True,1,4691,120,51.375,1.459,-0.075,-0.05,-0.014
+BTCUSDT,1min,2nd half,fast,1,True,2,4761,50,50.704,1.449,-0.087,-0.062,-0.026
+BTCUSDT,1min,2nd half,fast,1,True,3,4775,36,51.372,1.447,-0.075,-0.05,-0.014
+BTCUSDT,1min,2nd half,fast,1,True,5,4798,13,51.251,1.443,-0.077,-0.052,-0.016
+BTCUSDT,1min,2nd half,fast,2,False,1,24679,854,50.03,0.637,-0.099,-0.074,-0.039
+BTCUSDT,1min,2nd half,fast,2,False,2,25233,300,49.594,0.63,-0.107,-0.083,-0.048
+BTCUSDT,1min,2nd half,fast,2,False,3,25343,189,49.607,0.628,-0.107,-0.082,-0.048
+BTCUSDT,1min,2nd half,fast,2,False,5,25474,58,49.627,0.627,-0.107,-0.082,-0.047
+BTCUSDT,1min,2nd half,fast,2,True,1,10544,321,50.929,0.974,-0.083,-0.058,-0.022
+BTCUSDT,1min,2nd half,fast,2,True,2,10744,121,50.326,0.965,-0.094,-0.069,-0.034
+BTCUSDT,1min,2nd half,fast,2,True,3,10786,79,51.326,0.963,-0.076,-0.05,-0.015
+BTCUSDT,1min,2nd half,fast,2,True,5,10835,30,51.371,0.96,-0.075,-0.05,-0.014
+BTCUSDT,1min,2nd half,baseline_call,-1,False,1,126832,4927,49.867,0.281,-0.102,-0.077,-0.043
+BTCUSDT,1min,2nd half,baseline_call,-1,False,2,129773,1985,49.594,0.278,-0.107,-0.083,-0.048
+BTCUSDT,1min,2nd half,baseline_call,-1,False,3,130680,1077,49.503,0.277,-0.109,-0.084,-0.05
+BTCUSDT,1min,2nd half,baseline_call,-1,False,5,131311,444,49.364,0.276,-0.111,-0.087,-0.052
+BTCUSDT,5min,all,std,0,False,1,1985,5,49.622,2.244,-0.107,-0.082,-0.047
+BTCUSDT,5min,all,std,0,False,2,1989,1,50.729,2.242,-0.087,-0.062,-0.026
+BTCUSDT,5min,all,std,0,False,3,1984,6,50.454,2.245,-0.092,-0.067,-0.031
+BTCUSDT,5min,all,std,0,False,5,1984,6,49.698,2.245,-0.105,-0.081,-0.046
+BTCUSDT,5min,all,std,0,True,1,966,2,50.828,3.217,-0.085,-0.06,-0.024
+BTCUSDT,5min,all,std,0,True,2,967,1,54.395,3.203,-0.021,0.006,0.044
+BTCUSDT,5min,all,std,0,True,3,964,4,52.905,3.215,-0.048,-0.021,0.016
+BTCUSDT,5min,all,std,0,True,5,965,3,53.679,3.21,-0.034,-0.007,0.031
+BTCUSDT,5min,all,std,1,False,1,5739,23,49.416,1.32,-0.111,-0.086,-0.051
+BTCUSDT,5min,all,std,1,False,2,5754,8,50.313,1.318,-0.094,-0.069,-0.034
+BTCUSDT,5min,all,std,1,False,3,5752,10,50.556,1.318,-0.09,-0.065,-0.029
+BTCUSDT,5min,all,std,1,False,5,5754,8,49.479,1.318,-0.109,-0.085,-0.05
+BTCUSDT,5min,all,std,1,True,1,2919,8,51.799,1.85,-0.068,-0.042,-0.005
+BTCUSDT,5min,all,std,1,True,2,2925,2,54.017,1.843,-0.028,-0.001,0.037
+BTCUSDT,5min,all,std,1,True,3,2920,7,53.322,1.846,-0.04,-0.014,0.024
+BTCUSDT,5min,all,std,1,True,5,2924,3,51.744,1.848,-0.069,-0.043,-0.007
+BTCUSDT,5min,all,std,2,False,1,9150,36,49.104,1.045,-0.116,-0.092,-0.057
+BTCUSDT,5min,all,std,2,False,2,9174,11,50.392,1.044,-0.093,-0.068,-0.032
+BTCUSDT,5min,all,std,2,False,3,9171,14,50.812,1.044,-0.085,-0.06,-0.024
+BTCUSDT,5min,all,std,2,False,5,9175,9,50.169,1.044,-0.097,-0.072,-0.037
+BTCUSDT,5min,all,std,2,True,1,5386,19,50.743,1.362,-0.087,-0.061,-0.026
+BTCUSDT,5min,all,std,2,True,2,5400,4,52.759,1.359,-0.05,-0.024,0.013
+BTCUSDT,5min,all,std,2,True,3,5395,9,53.16,1.359,-0.043,-0.017,0.021
+BTCUSDT,5min,all,std,2,True,5,5401,3,52.361,1.359,-0.058,-0.031,0.005
+BTCUSDT,5min,all,fast,0,False,1,1325,4,48.755,2.746,-0.122,-0.098,-0.064
+BTCUSDT,5min,all,fast,0,False,2,1328,1,46.687,2.738,-0.16,-0.136,-0.104
+BTCUSDT,5min,all,fast,0,False,3,1329,0,46.877,2.738,-0.156,-0.133,-0.1
+BTCUSDT,5min,all,fast,0,False,5,1327,2,45.742,2.735,-0.177,-0.154,-0.122
+BTCUSDT,5min,all,fast,0,True,1,580,1,51.552,4.15,-0.072,-0.046,-0.01
+BTCUSDT,5min,all,fast,0,True,2,580,1,49.138,4.152,-0.116,-0.091,-0.057
+BTCUSDT,5min,all,fast,0,True,3,581,0,47.504,4.144,-0.145,-0.121,-0.088
+BTCUSDT,5min,all,fast,0,True,5,581,0,47.16,4.142,-0.151,-0.128,-0.095
+BTCUSDT,5min,all,fast,1,False,1,6049,14,49.793,1.286,-0.104,-0.079,-0.044
+BTCUSDT,5min,all,fast,1,False,2,6060,3,49.076,1.284,-0.117,-0.092,-0.058
+BTCUSDT,5min,all,fast,1,False,3,6056,7,49.571,1.285,-0.108,-0.083,-0.048
+BTCUSDT,5min,all,fast,1,False,5,6056,6,49.141,1.285,-0.115,-0.091,-0.056
+BTCUSDT,5min,all,fast,1,True,1,2368,5,51.394,2.054,-0.075,-0.049,-0.013
+BTCUSDT,5min,all,fast,1,True,2,2371,2,51.118,2.053,-0.08,-0.054,-0.019
+BTCUSDT,5min,all,fast,1,True,3,2369,4,50.274,2.055,-0.095,-0.07,-0.035
+BTCUSDT,5min,all,fast,1,True,5,2371,2,50.316,2.054,-0.094,-0.069,-0.034
+BTCUSDT,5min,all,fast,2,False,1,10773,38,49.513,0.963,-0.109,-0.084,-0.049
+BTCUSDT,5min,all,fast,2,False,2,10801,10,49.495,0.962,-0.109,-0.084,-0.05
+BTCUSDT,5min,all,fast,2,False,3,10800,11,49.639,0.962,-0.106,-0.082,-0.047
+BTCUSDT,5min,all,fast,2,False,5,10796,14,49.027,0.962,-0.118,-0.093,-0.059
+BTCUSDT,5min,all,fast,2,True,1,4833,17,50.735,1.438,-0.087,-0.061,-0.026
+BTCUSDT,5min,all,fast,2,True,2,4846,4,51.465,1.436,-0.074,-0.048,-0.012
+BTCUSDT,5min,all,fast,2,True,3,4842,8,51.074,1.437,-0.081,-0.055,-0.019
+BTCUSDT,5min,all,fast,2,True,5,4844,6,50.495,1.437,-0.091,-0.066,-0.03
+BTCUSDT,5min,all,baseline_call,-1,False,1,52480,223,49.497,0.436,-0.109,-0.084,-0.05
+BTCUSDT,5min,all,baseline_call,-1,False,2,52633,69,49.26,0.436,-0.113,-0.089,-0.054
+BTCUSDT,5min,all,baseline_call,-1,False,3,52645,56,49.093,0.436,-0.116,-0.092,-0.057
+BTCUSDT,5min,all,baseline_call,-1,False,5,52650,49,49.44,0.436,-0.11,-0.085,-0.051
+BTCUSDT,5min,1st half,std,0,False,1,1006,2,49.205,3.152,-0.114,-0.09,-0.055
+BTCUSDT,5min,1st half,std,0,False,2,1008,0,51.587,3.148,-0.071,-0.046,-0.01
+BTCUSDT,5min,1st half,std,0,False,3,1005,3,52.139,3.152,-0.061,-0.035,0.001
+BTCUSDT,5min,1st half,std,0,False,5,1005,3,51.443,3.153,-0.074,-0.048,-0.012
+BTCUSDT,5min,1st half,std,0,True,1,501,2,51.098,4.467,-0.08,-0.055,-0.019
+BTCUSDT,5min,1st half,std,0,True,2,503,0,54.871,4.438,-0.012,0.015,0.054
+BTCUSDT,5min,1st half,std,0,True,3,500,3,53.2,4.463,-0.042,-0.016,0.021
+BTCUSDT,5min,1st half,std,0,True,5,502,1,55.179,4.439,-0.007,0.021,0.059
+BTCUSDT,5min,1st half,std,1,False,1,2831,12,48.569,1.879,-0.126,-0.101,-0.067
+BTCUSDT,5min,1st half,std,1,False,2,2838,5,50.282,1.877,-0.095,-0.07,-0.035
+BTCUSDT,5min,1st half,std,1,False,3,2837,6,51.569,1.877,-0.072,-0.046,-0.01
+BTCUSDT,5min,1st half,std,1,False,5,2840,3,49.859,1.876,-0.103,-0.078,-0.043
+BTCUSDT,5min,1st half,std,1,True,1,1430,5,51.469,2.643,-0.074,-0.048,-0.012
+BTCUSDT,5min,1st half,std,1,True,2,1435,0,54.077,2.631,-0.027,0.0,0.038
+BTCUSDT,5min,1st half,std,1,True,3,1429,6,53.464,2.639,-0.038,-0.011,0.027
+BTCUSDT,5min,1st half,std,1,True,5,1434,1,51.813,2.639,-0.067,-0.041,-0.005
+BTCUSDT,5min,1st half,std,2,False,1,4525,20,48.42,1.486,-0.128,-0.104,-0.07
+BTCUSDT,5min,1st half,std,2,False,2,4539,6,50.341,1.484,-0.094,-0.069,-0.033
+BTCUSDT,5min,1st half,std,2,False,3,4537,8,51.047,1.484,-0.081,-0.056,-0.02
+BTCUSDT,5min,1st half,std,2,False,5,4542,3,50.066,1.484,-0.099,-0.074,-0.039
+BTCUSDT,5min,1st half,std,2,True,1,2637,10,50.474,1.947,-0.091,-0.066,-0.031
+BTCUSDT,5min,1st half,std,2,True,2,2647,0,53.041,1.94,-0.045,-0.019,0.018
+BTCUSDT,5min,1st half,std,2,True,3,2639,8,52.709,1.944,-0.051,-0.025,0.012
+BTCUSDT,5min,1st half,std,2,True,5,2646,1,51.776,1.943,-0.068,-0.042,-0.006
+BTCUSDT,5min,1st half,fast,0,False,1,650,2,50.308,3.922,-0.094,-0.069,-0.034
+BTCUSDT,5min,1st half,fast,0,False,2,651,1,46.083,3.907,-0.171,-0.147,-0.115
+BTCUSDT,5min,1st half,fast,0,False,3,652,0,47.086,3.91,-0.152,-0.129,-0.096
+BTCUSDT,5min,1st half,fast,0,False,5,651,1,45.469,3.903,-0.182,-0.159,-0.127
+BTCUSDT,5min,1st half,fast,0,True,1,286,0,50.35,5.913,-0.094,-0.069,-0.033
+BTCUSDT,5min,1st half,fast,0,True,2,285,1,45.965,5.904,-0.173,-0.15,-0.117
+BTCUSDT,5min,1st half,fast,0,True,3,286,0,45.455,5.889,-0.182,-0.159,-0.127
+BTCUSDT,5min,1st half,fast,0,True,5,286,0,46.154,5.896,-0.169,-0.146,-0.114
+BTCUSDT,5min,1st half,fast,1,False,1,3002,6,49.933,1.825,-0.101,-0.076,-0.041
+BTCUSDT,5min,1st half,fast,1,False,2,3006,2,49.534,1.824,-0.108,-0.084,-0.049
+BTCUSDT,5min,1st half,fast,1,False,3,3005,3,50.283,1.824,-0.095,-0.07,-0.035
+BTCUSDT,5min,1st half,fast,1,False,5,3005,3,48.952,1.824,-0.119,-0.094,-0.06
+BTCUSDT,5min,1st half,fast,1,True,1,1191,3,50.21,2.898,-0.096,-0.071,-0.036
+BTCUSDT,5min,1st half,fast,1,True,2,1192,2,50.084,2.896,-0.098,-0.073,-0.038
+BTCUSDT,5min,1st half,fast,1,True,3,1192,2,49.581,2.896,-0.108,-0.083,-0.048
+BTCUSDT,5min,1st half,fast,1,True,5,1192,2,48.49,2.895,-0.127,-0.103,-0.069
+BTCUSDT,5min,1st half,fast,2,False,1,5358,19,49.272,1.366,-0.113,-0.088,-0.054
+BTCUSDT,5min,1st half,fast,2,False,2,5371,6,49.618,1.364,-0.107,-0.082,-0.047
+BTCUSDT,5min,1st half,fast,2,False,3,5373,4,50.102,1.364,-0.098,-0.073,-0.038
+BTCUSDT,5min,1st half,fast,2,False,5,5371,6,49.209,1.364,-0.114,-0.09,-0.055
+BTCUSDT,5min,1st half,fast,2,True,1,2447,11,50.225,2.022,-0.096,-0.071,-0.036
+BTCUSDT,5min,1st half,fast,2,True,2,2456,2,51.181,2.017,-0.079,-0.053,-0.017
+BTCUSDT,5min,1st half,fast,2,True,3,2455,3,50.631,2.018,-0.089,-0.063,-0.028
+BTCUSDT,5min,1st half,fast,2,True,5,2454,4,50.122,2.019,-0.098,-0.073,-0.038
+BTCUSDT,5min,1st half,baseline_call,-1,False,1,26217,134,49.502,0.618,-0.109,-0.084,-0.05
+BTCUSDT,5min,1st half,baseline_call,-1,False,2,26304,46,49.072,0.616,-0.117,-0.092,-0.058
+BTCUSDT,5min,1st half,baseline_call,-1,False,3,26317,32,49.12,0.616,-0.116,-0.091,-0.057
+BTCUSDT,5min,1st half,baseline_call,-1,False,5,26324,23,49.525,0.616,-0.109,-0.084,-0.049
+BTCUSDT,5min,2nd half,std,0,False,1,978,3,50.102,3.198,-0.098,-0.073,-0.038
+BTCUSDT,5min,2nd half,std,0,False,2,980,1,49.796,3.194,-0.104,-0.079,-0.044
+BTCUSDT,5min,2nd half,std,0,False,3,978,3,48.671,3.197,-0.124,-0.1,-0.066
+BTCUSDT,5min,2nd half,std,0,False,5,978,3,47.853,3.195,-0.139,-0.115,-0.081
+BTCUSDT,5min,2nd half,std,0,True,1,465,0,50.538,4.637,-0.09,-0.065,-0.03
+BTCUSDT,5min,2nd half,std,0,True,2,464,1,53.879,4.628,-0.03,-0.003,0.034
+BTCUSDT,5min,2nd half,std,0,True,3,464,1,52.586,4.636,-0.053,-0.027,0.01
+BTCUSDT,5min,2nd half,std,0,True,5,463,2,52.052,4.643,-0.063,-0.037,-0.001
+BTCUSDT,5min,2nd half,std,1,False,1,2906,11,50.275,1.855,-0.095,-0.07,-0.035
+BTCUSDT,5min,2nd half,std,1,False,2,2914,3,50.343,1.852,-0.094,-0.069,-0.033
+BTCUSDT,5min,2nd half,std,1,False,3,2913,4,49.571,1.853,-0.108,-0.083,-0.048
+BTCUSDT,5min,2nd half,std,1,False,5,2912,5,49.107,1.853,-0.116,-0.092,-0.057
+BTCUSDT,5min,2nd half,std,1,True,1,1488,3,52.151,2.59,-0.061,-0.035,0.001
+BTCUSDT,5min,2nd half,std,1,True,2,1489,2,53.996,2.583,-0.028,-0.001,0.037
+BTCUSDT,5min,2nd half,std,1,True,3,1490,1,53.221,2.585,-0.042,-0.015,0.022
+BTCUSDT,5min,2nd half,std,1,True,5,1489,2,51.713,2.59,-0.069,-0.043,-0.007
+BTCUSDT,5min,2nd half,std,2,False,1,4622,16,49.805,1.471,-0.104,-0.079,-0.044
+BTCUSDT,5min,2nd half,std,2,False,2,4632,5,50.453,1.469,-0.092,-0.067,-0.031
+BTCUSDT,5min,2nd half,std,2,False,3,4631,6,50.572,1.469,-0.09,-0.064,-0.029
+BTCUSDT,5min,2nd half,std,2,False,5,4630,6,50.281,1.47,-0.095,-0.07,-0.035
+BTCUSDT,5min,2nd half,std,2,True,1,2747,9,51.037,1.908,-0.081,-0.056,-0.02
+BTCUSDT,5min,2nd half,std,2,True,2,2751,4,52.526,1.904,-0.055,-0.028,0.009
+BTCUSDT,5min,2nd half,std,2,True,3,2754,1,53.631,1.901,-0.035,-0.008,0.03
+BTCUSDT,5min,2nd half,std,2,True,5,2753,2,52.96,1.903,-0.047,-0.02,0.017
+BTCUSDT,5min,2nd half,fast,0,False,1,674,2,47.181,3.846,-0.151,-0.127,-0.094
+BTCUSDT,5min,2nd half,fast,0,False,2,676,0,47.189,3.84,-0.151,-0.127,-0.094
+BTCUSDT,5min,2nd half,fast,0,False,3,676,0,46.598,3.837,-0.161,-0.138,-0.105
+BTCUSDT,5min,2nd half,fast,0,False,5,675,1,45.926,3.836,-0.173,-0.15,-0.118
+BTCUSDT,5min,2nd half,fast,0,True,1,294,1,52.721,5.823,-0.051,-0.025,0.012
+BTCUSDT,5min,2nd half,fast,0,True,2,295,0,52.203,5.817,-0.06,-0.034,0.002
+BTCUSDT,5min,2nd half,fast,0,True,3,295,0,49.492,5.822,-0.109,-0.084,-0.05
+BTCUSDT,5min,2nd half,fast,0,True,5,295,0,48.136,5.818,-0.134,-0.109,-0.076
+BTCUSDT,5min,2nd half,fast,1,False,1,3044,8,49.639,1.812,-0.107,-0.082,-0.047
+BTCUSDT,5min,2nd half,fast,1,False,2,3051,1,48.607,1.81,-0.125,-0.101,-0.067
+BTCUSDT,5min,2nd half,fast,1,False,3,3048,4,48.885,1.811,-0.12,-0.096,-0.061
+BTCUSDT,5min,2nd half,fast,1,False,5,3048,3,49.311,1.811,-0.112,-0.088,-0.053
+BTCUSDT,5min,2nd half,fast,1,True,1,1175,2,52.596,2.913,-0.053,-0.027,0.01
+BTCUSDT,5min,2nd half,fast,1,True,2,1177,0,52.167,2.912,-0.061,-0.035,0.002
+BTCUSDT,5min,2nd half,fast,1,True,3,1175,2,51.064,2.917,-0.081,-0.055,-0.02
+BTCUSDT,5min,2nd half,fast,1,True,5,1177,0,52.167,2.912,-0.061,-0.035,0.002
+BTCUSDT,5min,2nd half,fast,2,False,1,5412,19,49.741,1.359,-0.105,-0.08,-0.045
+BTCUSDT,5min,2nd half,fast,2,False,2,5427,4,49.364,1.357,-0.111,-0.087,-0.052
+BTCUSDT,5min,2nd half,fast,2,False,3,5424,7,49.189,1.358,-0.115,-0.09,-0.056
+BTCUSDT,5min,2nd half,fast,2,False,5,5422,8,48.838,1.358,-0.121,-0.096,-0.062
+BTCUSDT,5min,2nd half,fast,2,True,1,2384,6,51.258,2.047,-0.077,-0.052,-0.016
+BTCUSDT,5min,2nd half,fast,2,True,2,2388,2,51.759,2.045,-0.068,-0.042,-0.006
+BTCUSDT,5min,2nd half,fast,2,True,3,2385,5,51.572,2.047,-0.072,-0.046,-0.01
+BTCUSDT,5min,2nd half,fast,2,True,5,2388,2,50.879,2.046,-0.084,-0.059,-0.023
+BTCUSDT,5min,2nd half,baseline_call,-1,False,1,26262,89,49.49,0.617,-0.109,-0.084,-0.05
+BTCUSDT,5min,2nd half,baseline_call,-1,False,2,26327,23,49.444,0.616,-0.11,-0.085,-0.051
+BTCUSDT,5min,2nd half,baseline_call,-1,False,3,26325,24,49.06,0.616,-0.117,-0.092,-0.058
+BTCUSDT,5min,2nd half,baseline_call,-1,False,5,26321,26,49.348,0.616,-0.112,-0.087,-0.053
+ETHUSDT,1min,all,std,0,False,1,9221,231,50.949,1.041,-0.083,-0.057,-0.022
+ETHUSDT,1min,all,std,0,False,2,9367,85,49.504,1.033,-0.109,-0.084,-0.05
+ETHUSDT,1min,all,std,0,False,3,9386,66,49.425,1.032,-0.11,-0.086,-0.051
+ETHUSDT,1min,all,std,0,False,5,9421,31,49.623,1.03,-0.107,-0.082,-0.047
+ETHUSDT,1min,all,std,0,True,1,4558,119,51.163,1.481,-0.079,-0.053,-0.018
+ETHUSDT,1min,all,std,0,True,2,4629,48,49.752,1.47,-0.104,-0.08,-0.045
+ETHUSDT,1min,all,std,0,True,3,4638,39,50.216,1.468,-0.096,-0.071,-0.036
+ETHUSDT,1min,all,std,0,True,5,4664,13,50.772,1.464,-0.086,-0.061,-0.025
+ETHUSDT,1min,all,std,1,False,1,26997,560,50.013,0.609,-0.1,-0.075,-0.04
+ETHUSDT,1min,all,std,1,False,2,27341,216,49.654,0.605,-0.106,-0.081,-0.047
+ETHUSDT,1min,all,std,1,False,3,27394,163,49.956,0.604,-0.101,-0.076,-0.041
+ETHUSDT,1min,all,std,1,False,5,27475,82,50.111,0.603,-0.098,-0.073,-0.038
+ETHUSDT,1min,all,std,1,True,1,13875,290,50.948,0.849,-0.083,-0.057,-0.022
+ETHUSDT,1min,all,std,1,True,2,14037,128,50.88,0.844,-0.084,-0.059,-0.023
+ETHUSDT,1min,all,std,1,True,3,14071,94,51.624,0.843,-0.071,-0.045,-0.009
+ETHUSDT,1min,all,std,1,True,5,14125,40,51.873,0.841,-0.066,-0.04,-0.004
+ETHUSDT,1min,all,std,2,False,1,43075,912,50.266,0.482,-0.095,-0.07,-0.035
+ETHUSDT,1min,all,std,2,False,2,43652,335,50.06,0.479,-0.099,-0.074,-0.039
+ETHUSDT,1min,all,std,2,False,3,43753,234,50.175,0.478,-0.097,-0.072,-0.037
+ETHUSDT,1min,all,std,2,False,5,43861,126,50.366,0.477,-0.093,-0.068,-0.033
+ETHUSDT,1min,all,std,2,True,1,25552,537,51.072,0.625,-0.081,-0.055,-0.019
+ETHUSDT,1min,all,std,2,True,2,25875,214,51.196,0.621,-0.078,-0.053,-0.017
+ETHUSDT,1min,all,std,2,True,3,25939,150,51.652,0.621,-0.07,-0.044,-0.008
+ETHUSDT,1min,all,std,2,True,5,26029,60,51.861,0.619,-0.066,-0.041,-0.004
+ETHUSDT,1min,all,fast,0,False,1,5984,116,47.594,1.291,-0.143,-0.12,-0.086
+ETHUSDT,1min,all,fast,0,False,2,6055,45,48.126,1.284,-0.134,-0.11,-0.076
+ETHUSDT,1min,all,fast,0,False,3,6068,32,49.077,1.284,-0.117,-0.092,-0.058
+ETHUSDT,1min,all,fast,0,False,5,6081,19,48.282,1.282,-0.131,-0.107,-0.073
+ETHUSDT,1min,all,fast,0,True,1,2631,53,49.031,1.949,-0.117,-0.093,-0.059
+ETHUSDT,1min,all,fast,0,True,2,2661,23,49.831,1.939,-0.103,-0.078,-0.043
+ETHUSDT,1min,all,fast,0,True,3,2672,12,50.449,1.934,-0.092,-0.067,-0.031
+ETHUSDT,1min,all,fast,0,True,5,2674,10,50.449,1.934,-0.092,-0.067,-0.031
+ETHUSDT,1min,all,fast,1,False,1,27884,536,49.161,0.599,-0.115,-0.091,-0.056
+ETHUSDT,1min,all,fast,1,False,2,28242,178,49.005,0.595,-0.118,-0.093,-0.059
+ETHUSDT,1min,all,fast,1,False,3,28266,153,48.896,0.595,-0.12,-0.095,-0.061
+ETHUSDT,1min,all,fast,1,False,5,28333,86,48.569,0.594,-0.126,-0.101,-0.067
+ETHUSDT,1min,all,fast,1,True,1,10499,207,50.757,0.976,-0.086,-0.061,-0.025
+ETHUSDT,1min,all,fast,1,True,2,10634,72,50.658,0.97,-0.088,-0.063,-0.027
+ETHUSDT,1min,all,fast,1,True,3,10650,56,50.535,0.969,-0.09,-0.065,-0.03
+ETHUSDT,1min,all,fast,1,True,5,10666,40,50.413,0.968,-0.093,-0.067,-0.032
+ETHUSDT,1min,all,fast,2,False,1,51788,1079,49.575,0.439,-0.108,-0.083,-0.048
+ETHUSDT,1min,all,fast,2,False,2,52471,396,49.471,0.437,-0.11,-0.085,-0.05
+ETHUSDT,1min,all,fast,2,False,3,52566,300,49.287,0.436,-0.113,-0.088,-0.054
+ETHUSDT,1min,all,fast,2,False,5,52690,176,48.814,0.436,-0.121,-0.097,-0.063
+ETHUSDT,1min,all,fast,2,True,1,22494,461,50.814,0.667,-0.085,-0.06,-0.024
+ETHUSDT,1min,all,fast,2,True,2,22777,178,50.99,0.662,-0.082,-0.057,-0.021
+ETHUSDT,1min,all,fast,2,True,3,22831,124,50.988,0.662,-0.082,-0.057,-0.021
+ETHUSDT,1min,all,fast,2,True,5,22877,78,50.601,0.661,-0.089,-0.064,-0.028
+ETHUSDT,1min,all,baseline_call,-1,False,1,258154,5365,50.093,0.197,-0.098,-0.073,-0.038
+ETHUSDT,1min,all,baseline_call,-1,False,2,261295,2223,49.862,0.196,-0.102,-0.078,-0.043
+ETHUSDT,1min,all,baseline_call,-1,False,3,262089,1428,49.739,0.195,-0.105,-0.08,-0.045
+ETHUSDT,1min,all,baseline_call,-1,False,5,262671,844,49.62,0.195,-0.107,-0.082,-0.047
+ETHUSDT,1min,1st half,std,0,False,1,4681,131,51.378,1.461,-0.075,-0.05,-0.014
+ETHUSDT,1min,1st half,std,0,False,2,4765,47,49.738,1.449,-0.105,-0.08,-0.045
+ETHUSDT,1min,1st half,std,0,False,3,4774,38,49.372,1.447,-0.111,-0.087,-0.052
+ETHUSDT,1min,1st half,std,0,False,5,4793,19,49.76,1.444,-0.104,-0.079,-0.045
+ETHUSDT,1min,1st half,std,0,True,1,2344,69,52.389,2.063,-0.057,-0.031,0.006
+ETHUSDT,1min,1st half,std,0,True,2,2384,29,49.455,2.048,-0.11,-0.085,-0.05
+ETHUSDT,1min,1st half,std,0,True,3,2391,22,50.816,2.045,-0.085,-0.06,-0.024
+ETHUSDT,1min,1st half,std,0,True,5,2406,7,51.081,2.038,-0.081,-0.055,-0.019
+ETHUSDT,1min,1st half,std,1,False,1,13740,296,49.869,0.853,-0.102,-0.077,-0.043
+ETHUSDT,1min,1st half,std,1,False,2,13915,121,49.723,0.848,-0.105,-0.08,-0.045
+ETHUSDT,1min,1st half,std,1,False,3,13939,97,49.946,0.847,-0.101,-0.076,-0.041
+ETHUSDT,1min,1st half,std,1,False,5,13982,54,50.286,0.846,-0.095,-0.07,-0.035
+ETHUSDT,1min,1st half,std,1,True,1,7153,157,50.818,1.182,-0.085,-0.06,-0.024
+ETHUSDT,1min,1st half,std,1,True,2,7231,79,50.878,1.176,-0.084,-0.059,-0.023
+ETHUSDT,1min,1st half,std,1,True,3,7256,54,51.557,1.173,-0.072,-0.046,-0.01
+ETHUSDT,1min,1st half,std,1,True,5,7286,24,51.976,1.171,-0.064,-0.038,-0.002
+ETHUSDT,1min,1st half,std,2,False,1,21771,505,49.952,0.678,-0.101,-0.076,-0.041
+ETHUSDT,1min,1st half,std,2,False,2,22089,187,49.876,0.673,-0.102,-0.077,-0.042
+ETHUSDT,1min,1st half,std,2,False,3,22133,142,49.876,0.672,-0.102,-0.077,-0.042
+ETHUSDT,1min,1st half,std,2,False,5,22199,76,50.232,0.671,-0.096,-0.071,-0.036
+ETHUSDT,1min,1st half,std,2,True,1,12959,293,50.768,0.878,-0.086,-0.061,-0.025
+ETHUSDT,1min,1st half,std,2,True,2,13125,127,51.01,0.873,-0.082,-0.056,-0.021
+ETHUSDT,1min,1st half,std,2,True,3,13162,89,51.52,0.871,-0.073,-0.047,-0.011
+ETHUSDT,1min,1st half,std,2,True,5,13219,32,51.691,0.869,-0.07,-0.044,-0.008
+ETHUSDT,1min,1st half,fast,0,False,1,3055,67,47.561,1.807,-0.144,-0.12,-0.087
+ETHUSDT,1min,1st half,fast,0,False,2,3094,28,48.546,1.797,-0.126,-0.102,-0.068
+ETHUSDT,1min,1st half,fast,0,False,3,3100,22,50.355,1.796,-0.094,-0.068,-0.033
+ETHUSDT,1min,1st half,fast,0,False,5,3106,16,49.195,1.794,-0.114,-0.09,-0.055
+ETHUSDT,1min,1st half,fast,0,True,1,1371,31,48.942,2.7,-0.119,-0.095,-0.06
+ETHUSDT,1min,1st half,fast,0,True,2,1388,14,50.288,2.684,-0.095,-0.07,-0.034
+ETHUSDT,1min,1st half,fast,0,True,3,1393,9,52.261,2.677,-0.059,-0.033,0.003
+ETHUSDT,1min,1st half,fast,0,True,5,1394,8,52.152,2.676,-0.061,-0.035,0.001
+ETHUSDT,1min,1st half,fast,1,False,1,13991,281,48.867,0.845,-0.12,-0.096,-0.062
+ETHUSDT,1min,1st half,fast,1,False,2,14180,92,48.992,0.84,-0.118,-0.094,-0.059
+ETHUSDT,1min,1st half,fast,1,False,3,14177,95,49.037,0.84,-0.117,-0.093,-0.058
+ETHUSDT,1min,1st half,fast,1,False,5,14219,52,48.843,0.838,-0.121,-0.096,-0.062
+ETHUSDT,1min,1st half,fast,1,True,1,5349,115,50.925,1.367,-0.083,-0.058,-0.022
+ETHUSDT,1min,1st half,fast,1,True,2,5423,41,50.784,1.358,-0.086,-0.061,-0.025
+ETHUSDT,1min,1st half,fast,1,True,3,5430,34,51.271,1.357,-0.077,-0.051,-0.016
+ETHUSDT,1min,1st half,fast,1,True,5,5440,23,50.588,1.356,-0.089,-0.064,-0.029
+ETHUSDT,1min,1st half,fast,2,False,1,26040,592,49.171,0.62,-0.115,-0.09,-0.056
+ETHUSDT,1min,1st half,fast,2,False,2,26411,221,49.252,0.615,-0.113,-0.089,-0.054
+ETHUSDT,1min,1st half,fast,2,False,3,26450,182,49.38,0.615,-0.111,-0.086,-0.052
+ETHUSDT,1min,1st half,fast,2,False,5,26526,105,48.869,0.614,-0.12,-0.096,-0.062
+ETHUSDT,1min,1st half,fast,2,True,1,11318,258,50.945,0.94,-0.083,-0.058,-0.022
+ETHUSDT,1min,1st half,fast,2,True,2,11478,98,50.627,0.933,-0.089,-0.063,-0.028
+ETHUSDT,1min,1st half,fast,2,True,3,11509,67,51.368,0.932,-0.075,-0.05,-0.014
+ETHUSDT,1min,1st half,fast,2,True,5,11527,48,50.438,0.931,-0.092,-0.067,-0.032
+ETHUSDT,1min,1st half,baseline_call,-1,False,1,128743,3016,50.278,0.279,-0.095,-0.07,-0.035
+ETHUSDT,1min,1st half,baseline_call,-1,False,2,130455,1303,49.996,0.277,-0.1,-0.075,-0.04
+ETHUSDT,1min,1st half,baseline_call,-1,False,3,130895,862,49.851,0.276,-0.103,-0.078,-0.043
+ETHUSDT,1min,1st half,baseline_call,-1,False,5,131244,511,49.685,0.276,-0.106,-0.081,-0.046
+ETHUSDT,1min,2nd half,std,0,False,1,4536,100,50.485,1.485,-0.091,-0.066,-0.031
+ETHUSDT,1min,2nd half,std,0,False,2,4598,38,49.261,1.475,-0.113,-0.089,-0.054
+ETHUSDT,1min,2nd half,std,0,False,3,4608,28,49.436,1.473,-0.11,-0.085,-0.051
+ETHUSDT,1min,2nd half,std,0,False,5,4624,12,49.524,1.471,-0.109,-0.084,-0.049
+ETHUSDT,1min,2nd half,std,0,True,1,2212,50,49.864,2.126,-0.102,-0.078,-0.043
+ETHUSDT,1min,2nd half,std,0,True,2,2243,19,50.067,2.111,-0.099,-0.074,-0.039
+ETHUSDT,1min,2nd half,std,0,True,3,2245,17,49.532,2.11,-0.108,-0.084,-0.049
+ETHUSDT,1min,2nd half,std,0,True,5,2256,6,50.488,2.105,-0.091,-0.066,-0.031
+ETHUSDT,1min,2nd half,std,1,False,1,13250,264,50.151,0.869,-0.097,-0.072,-0.037
+ETHUSDT,1min,2nd half,std,1,False,2,13419,95,49.572,0.863,-0.108,-0.083,-0.048
+ETHUSDT,1min,2nd half,std,1,False,3,13448,66,49.941,0.862,-0.101,-0.076,-0.041
+ETHUSDT,1min,2nd half,std,1,False,5,13486,28,49.941,0.861,-0.101,-0.076,-0.041
+ETHUSDT,1min,2nd half,std,1,True,1,6720,133,51.071,1.22,-0.081,-0.055,-0.019
+ETHUSDT,1min,2nd half,std,1,True,2,6804,49,50.867,1.212,-0.084,-0.059,-0.023
+ETHUSDT,1min,2nd half,std,1,True,3,6813,40,51.666,1.211,-0.07,-0.044,-0.008
+ETHUSDT,1min,2nd half,std,1,True,5,6837,16,51.762,1.209,-0.068,-0.042,-0.006
+ETHUSDT,1min,2nd half,std,2,False,1,21294,407,50.582,0.685,-0.09,-0.064,-0.029
+ETHUSDT,1min,2nd half,std,2,False,2,21553,148,50.253,0.681,-0.095,-0.07,-0.035
+ETHUSDT,1min,2nd half,std,2,False,3,21609,92,50.479,0.68,-0.091,-0.066,-0.031
+ETHUSDT,1min,2nd half,std,2,False,5,21651,50,50.51,0.68,-0.091,-0.066,-0.03
+ETHUSDT,1min,2nd half,std,2,True,1,12590,244,51.39,0.891,-0.075,-0.049,-0.013
+ETHUSDT,1min,2nd half,std,2,True,2,12747,87,51.4,0.885,-0.075,-0.049,-0.013
+ETHUSDT,1min,2nd half,std,2,True,3,12773,61,51.797,0.884,-0.068,-0.042,-0.006
+ETHUSDT,1min,2nd half,std,2,True,5,12806,28,52.038,0.883,-0.063,-0.037,-0.001
+ETHUSDT,1min,2nd half,fast,0,False,1,2928,49,47.678,1.846,-0.142,-0.118,-0.085
+ETHUSDT,1min,2nd half,fast,0,False,2,2960,17,47.703,1.836,-0.141,-0.118,-0.084
+ETHUSDT,1min,2nd half,fast,0,False,3,2967,10,47.759,1.834,-0.14,-0.116,-0.083
+ETHUSDT,1min,2nd half,fast,0,False,5,2974,3,47.276,1.831,-0.149,-0.125,-0.092
+ETHUSDT,1min,2nd half,fast,0,True,1,1258,22,49.205,2.819,-0.114,-0.09,-0.055
+ETHUSDT,1min,2nd half,fast,0,True,2,1271,9,49.41,2.805,-0.111,-0.086,-0.051
+ETHUSDT,1min,2nd half,fast,0,True,3,1277,3,48.551,2.797,-0.126,-0.102,-0.068
+ETHUSDT,1min,2nd half,fast,0,True,5,1278,2,48.513,2.796,-0.127,-0.103,-0.069
+ETHUSDT,1min,2nd half,fast,1,False,1,13887,255,49.456,0.849,-0.11,-0.085,-0.05
+ETHUSDT,1min,2nd half,fast,1,False,2,14056,86,49.018,0.843,-0.118,-0.093,-0.059
+ETHUSDT,1min,2nd half,fast,1,False,3,14083,58,48.754,0.842,-0.122,-0.098,-0.064
+ETHUSDT,1min,2nd half,fast,1,False,5,14107,34,48.267,0.841,-0.131,-0.107,-0.073
+ETHUSDT,1min,2nd half,fast,1,True,1,5146,92,50.602,1.394,-0.089,-0.064,-0.028
+ETHUSDT,1min,2nd half,fast,1,True,2,5207,31,50.528,1.386,-0.09,-0.065,-0.03
+ETHUSDT,1min,2nd half,fast,1,True,3,5216,22,49.77,1.385,-0.104,-0.079,-0.044
+ETHUSDT,1min,2nd half,fast,1,True,5,5221,17,50.182,1.384,-0.097,-0.072,-0.037
+ETHUSDT,1min,2nd half,fast,2,False,1,25744,486,49.984,0.623,-0.1,-0.075,-0.04
+ETHUSDT,1min,2nd half,fast,2,False,2,26056,174,49.697,0.619,-0.105,-0.081,-0.046
+ETHUSDT,1min,2nd half,fast,2,False,3,26111,118,49.194,0.619,-0.115,-0.09,-0.055
+ETHUSDT,1min,2nd half,fast,2,False,5,26158,71,48.761,0.618,-0.122,-0.098,-0.064
+ETHUSDT,1min,2nd half,fast,2,True,1,11170,203,50.689,0.946,-0.088,-0.062,-0.027
+ETHUSDT,1min,2nd half,fast,2,True,2,11293,80,51.368,0.941,-0.075,-0.05,-0.014
+ETHUSDT,1min,2nd half,fast,2,True,3,11316,57,50.601,0.94,-0.089,-0.064,-0.028
+ETHUSDT,1min,2nd half,fast,2,True,5,11343,30,50.78,0.939,-0.086,-0.061,-0.025
+ETHUSDT,1min,2nd half,baseline_call,-1,False,1,129410,2349,49.91,0.278,-0.102,-0.077,-0.042
+ETHUSDT,1min,2nd half,baseline_call,-1,False,2,130838,920,49.729,0.276,-0.105,-0.08,-0.045
+ETHUSDT,1min,2nd half,baseline_call,-1,False,3,131191,566,49.627,0.276,-0.107,-0.082,-0.047
+ETHUSDT,1min,2nd half,baseline_call,-1,False,5,131422,333,49.553,0.276,-0.108,-0.083,-0.049
+ETHUSDT,5min,all,std,0,False,1,1932,5,49.896,2.275,-0.102,-0.077,-0.042
+ETHUSDT,5min,all,std,0,False,2,1933,4,49.146,2.274,-0.115,-0.091,-0.056
+ETHUSDT,5min,all,std,0,False,3,1936,1,47.727,2.27,-0.141,-0.117,-0.084
+ETHUSDT,5min,all,std,0,False,5,1935,2,50.594,2.273,-0.089,-0.064,-0.029
+ETHUSDT,5min,all,std,0,True,1,886,1,51.467,3.358,-0.074,-0.048,-0.012
+ETHUSDT,5min,all,std,0,True,2,887,0,50.282,3.358,-0.095,-0.07,-0.035
+ETHUSDT,5min,all,std,0,True,3,886,1,48.871,3.359,-0.12,-0.096,-0.062
+ETHUSDT,5min,all,std,0,True,5,886,1,52.935,3.354,-0.047,-0.021,0.016
+ETHUSDT,5min,all,std,1,False,1,5743,17,49.469,1.319,-0.11,-0.085,-0.05
+ETHUSDT,5min,all,std,1,False,2,5754,6,50.261,1.318,-0.095,-0.07,-0.035
+ETHUSDT,5min,all,std,1,False,3,5753,6,49.174,1.318,-0.115,-0.09,-0.056
+ETHUSDT,5min,all,std,1,False,5,5750,9,50.643,1.319,-0.088,-0.063,-0.028
+ETHUSDT,5min,all,std,1,True,1,2940,6,50.714,1.844,-0.087,-0.062,-0.026
+ETHUSDT,5min,all,std,1,True,2,2946,0,51.46,1.842,-0.074,-0.048,-0.012
+ETHUSDT,5min,all,std,1,True,3,2941,4,50.935,1.844,-0.083,-0.058,-0.022
+ETHUSDT,5min,all,std,1,True,5,2940,5,52.483,1.842,-0.055,-0.029,0.008
+ETHUSDT,5min,all,std,2,False,1,9270,29,48.964,1.038,-0.119,-0.094,-0.06
+ETHUSDT,5min,all,std,2,False,2,9282,17,50.086,1.038,-0.098,-0.073,-0.038
+ETHUSDT,5min,all,std,2,False,3,9285,14,49.919,1.038,-0.101,-0.076,-0.042
+ETHUSDT,5min,all,std,2,False,5,9279,19,50.372,1.038,-0.093,-0.068,-0.033
+ETHUSDT,5min,all,std,2,True,1,5492,14,50.146,1.349,-0.097,-0.072,-0.037
+ETHUSDT,5min,all,std,2,True,2,5500,6,51.418,1.348,-0.074,-0.049,-0.013
+ETHUSDT,5min,all,std,2,True,3,5497,8,51.574,1.348,-0.072,-0.046,-0.01
+ETHUSDT,5min,all,std,2,True,5,5493,12,51.957,1.348,-0.065,-0.039,-0.002
+ETHUSDT,5min,all,fast,0,False,1,1436,3,47.006,2.634,-0.154,-0.13,-0.097
+ETHUSDT,5min,all,fast,0,False,2,1438,1,46.175,2.629,-0.169,-0.146,-0.113
+ETHUSDT,5min,all,fast,0,False,3,1436,2,48.329,2.637,-0.13,-0.106,-0.072
+ETHUSDT,5min,all,fast,0,False,5,1436,2,47.284,2.635,-0.149,-0.125,-0.092
+ETHUSDT,5min,all,fast,0,True,1,646,1,49.381,3.934,-0.111,-0.086,-0.052
+ETHUSDT,5min,all,fast,0,True,2,646,1,49.071,3.934,-0.117,-0.092,-0.058
+ETHUSDT,5min,all,fast,0,True,3,644,2,50.155,3.941,-0.097,-0.072,-0.037
+ETHUSDT,5min,all,fast,0,True,5,645,1,48.217,3.935,-0.132,-0.108,-0.074
+ETHUSDT,5min,all,fast,1,False,1,6347,20,47.802,1.254,-0.14,-0.116,-0.082
+ETHUSDT,5min,all,fast,1,False,2,6349,18,47.85,1.254,-0.139,-0.115,-0.081
+ETHUSDT,5min,all,fast,1,False,3,6358,8,48.176,1.253,-0.133,-0.109,-0.075
+ETHUSDT,5min,all,fast,1,False,5,6354,11,48.395,1.254,-0.129,-0.105,-0.071
+ETHUSDT,5min,all,fast,1,True,1,2551,10,50.294,1.98,-0.095,-0.07,-0.034
+ETHUSDT,5min,all,fast,1,True,2,2556,5,50.665,1.978,-0.088,-0.063,-0.027
+ETHUSDT,5min,all,fast,1,True,3,2553,7,50.255,1.979,-0.095,-0.07,-0.035
+ETHUSDT,5min,all,fast,1,True,5,2555,5,50.568,1.978,-0.09,-0.065,-0.029
+ETHUSDT,5min,all,fast,2,False,1,11084,37,48.403,0.949,-0.129,-0.105,-0.071
+ETHUSDT,5min,all,fast,2,False,2,11096,25,48.026,0.949,-0.136,-0.112,-0.078
+ETHUSDT,5min,all,fast,2,False,3,11108,12,48.136,0.948,-0.134,-0.109,-0.076
+ETHUSDT,5min,all,fast,2,False,5,11103,16,48.302,0.948,-0.131,-0.106,-0.073
+ETHUSDT,5min,all,fast,2,True,1,5077,18,50.916,1.403,-0.084,-0.058,-0.022
+ETHUSDT,5min,all,fast,2,True,2,5087,8,50.894,1.402,-0.084,-0.058,-0.023
+ETHUSDT,5min,all,fast,2,True,3,5086,8,50.374,1.402,-0.093,-0.068,-0.033
+ETHUSDT,5min,all,fast,2,True,5,5087,7,50.285,1.402,-0.095,-0.07,-0.035
+ETHUSDT,5min,all,baseline_call,-1,False,1,52538,165,49.714,0.436,-0.105,-0.08,-0.045
+ETHUSDT,5min,all,baseline_call,-1,False,2,52604,98,49.331,0.436,-0.112,-0.087,-0.053
+ETHUSDT,5min,all,baseline_call,-1,False,3,52616,85,49.417,0.436,-0.111,-0.086,-0.051
+ETHUSDT,5min,all,baseline_call,-1,False,5,52634,65,49.59,0.436,-0.107,-0.083,-0.048
+ETHUSDT,5min,1st half,std,0,False,1,977,3,48.721,3.198,-0.123,-0.099,-0.065
+ETHUSDT,5min,1st half,std,0,False,2,977,3,48.414,3.198,-0.129,-0.104,-0.07
+ETHUSDT,5min,1st half,std,0,False,3,980,0,45.816,3.183,-0.175,-0.152,-0.12
+ETHUSDT,5min,1st half,std,0,False,5,979,1,48.825,3.195,-0.121,-0.097,-0.063
+ETHUSDT,5min,1st half,std,0,True,1,436,1,49.541,4.789,-0.108,-0.083,-0.049
+ETHUSDT,5min,1st half,std,0,True,2,437,0,50.343,4.784,-0.094,-0.069,-0.033
+ETHUSDT,5min,1st half,std,0,True,3,437,0,46.682,4.773,-0.16,-0.136,-0.104
+ETHUSDT,5min,1st half,std,0,True,5,436,1,52.523,4.783,-0.055,-0.028,0.008
+ETHUSDT,5min,1st half,std,1,False,1,2900,9,49.69,1.857,-0.106,-0.081,-0.046
+ETHUSDT,5min,1st half,std,1,False,2,2905,4,50.671,1.855,-0.088,-0.063,-0.027
+ETHUSDT,5min,1st half,std,1,False,3,2906,3,49.071,1.855,-0.117,-0.092,-0.058
+ETHUSDT,5min,1st half,std,1,False,5,2904,5,50.413,1.856,-0.093,-0.067,-0.032
+ETHUSDT,5min,1st half,std,1,True,1,1474,3,51.9,2.603,-0.066,-0.04,-0.004
+ETHUSDT,5min,1st half,std,1,True,2,1477,0,52.065,2.6,-0.063,-0.037,-0.0
+ETHUSDT,5min,1st half,std,1,True,3,1476,1,50.271,2.603,-0.095,-0.07,-0.035
+ETHUSDT,5min,1st half,std,1,True,5,1474,3,52.849,2.6,-0.049,-0.022,0.015
+ETHUSDT,5min,1st half,std,2,False,1,4636,12,48.814,1.468,-0.121,-0.097,-0.063
+ETHUSDT,5min,1st half,std,2,False,2,4639,9,50.248,1.468,-0.096,-0.07,-0.035
+ETHUSDT,5min,1st half,std,2,False,3,4641,7,49.515,1.468,-0.109,-0.084,-0.049
+ETHUSDT,5min,1st half,std,2,False,5,4638,10,50.022,1.468,-0.1,-0.075,-0.04
+ETHUSDT,5min,1st half,std,2,True,1,2728,6,51.026,1.914,-0.082,-0.056,-0.02
+ETHUSDT,5min,1st half,std,2,True,2,2730,4,51.978,1.912,-0.064,-0.038,-0.002
+ETHUSDT,5min,1st half,std,2,True,3,2731,3,51.19,1.913,-0.079,-0.053,-0.017
+ETHUSDT,5min,1st half,std,2,True,5,2728,6,52.016,1.913,-0.064,-0.038,-0.001
+ETHUSDT,5min,1st half,fast,0,False,1,725,3,44.552,3.692,-0.198,-0.176,-0.145
+ETHUSDT,5min,1st half,fast,0,False,2,728,0,45.055,3.688,-0.189,-0.166,-0.135
+ETHUSDT,5min,1st half,fast,0,False,3,727,1,48.418,3.707,-0.128,-0.104,-0.07
+ETHUSDT,5min,1st half,fast,0,False,5,726,2,46.006,3.699,-0.172,-0.149,-0.117
+ETHUSDT,5min,1st half,fast,0,True,1,326,1,46.626,5.526,-0.161,-0.137,-0.105
+ETHUSDT,5min,1st half,fast,0,True,2,327,0,47.706,5.524,-0.141,-0.117,-0.084
+ETHUSDT,5min,1st half,fast,0,True,3,326,1,51.227,5.537,-0.078,-0.052,-0.016
+ETHUSDT,5min,1st half,fast,0,True,5,326,1,48.466,5.536,-0.128,-0.103,-0.069
+ETHUSDT,5min,1st half,fast,1,False,1,3199,11,46.483,1.764,-0.163,-0.14,-0.108
+ETHUSDT,5min,1st half,fast,1,False,2,3200,10,48.562,1.767,-0.126,-0.102,-0.068
+ETHUSDT,5min,1st half,fast,1,False,3,3207,3,48.955,1.765,-0.119,-0.094,-0.06
+ETHUSDT,5min,1st half,fast,1,False,5,3204,6,49.251,1.766,-0.113,-0.089,-0.054
+ETHUSDT,5min,1st half,fast,1,True,1,1280,5,49.141,2.795,-0.115,-0.091,-0.056
+ETHUSDT,5min,1st half,fast,1,True,2,1282,3,52.652,2.789,-0.052,-0.026,0.011
+ETHUSDT,5min,1st half,fast,1,True,3,1283,2,51.442,2.791,-0.074,-0.048,-0.012
+ETHUSDT,5min,1st half,fast,1,True,5,1282,3,51.794,2.791,-0.068,-0.042,-0.006
+ETHUSDT,5min,1st half,fast,2,False,1,5572,17,47.757,1.338,-0.14,-0.117,-0.083
+ETHUSDT,5min,1st half,fast,2,False,2,5575,14,48.717,1.339,-0.123,-0.099,-0.065
+ETHUSDT,5min,1st half,fast,2,False,3,5582,7,48.638,1.338,-0.125,-0.1,-0.066
+ETHUSDT,5min,1st half,fast,2,False,5,5581,8,49.095,1.338,-0.116,-0.092,-0.057
+ETHUSDT,5min,1st half,fast,2,True,1,2573,8,50.836,1.971,-0.085,-0.06,-0.024
+ETHUSDT,5min,1st half,fast,2,True,2,2577,4,52.27,1.968,-0.059,-0.033,0.004
+ETHUSDT,5min,1st half,fast,2,True,3,2578,3,51.047,1.969,-0.081,-0.056,-0.02
+ETHUSDT,5min,1st half,fast,2,True,5,2577,4,51.028,1.969,-0.081,-0.056,-0.02
+ETHUSDT,5min,1st half,baseline_call,-1,False,1,26262,89,49.84,0.617,-0.103,-0.078,-0.043
+ETHUSDT,5min,1st half,baseline_call,-1,False,2,26290,60,49.308,0.617,-0.112,-0.088,-0.053
+ETHUSDT,5min,1st half,baseline_call,-1,False,3,26303,46,49.565,0.617,-0.108,-0.083,-0.048
+ETHUSDT,5min,1st half,baseline_call,-1,False,5,26309,38,49.622,0.617,-0.107,-0.082,-0.047
+ETHUSDT,5min,2nd half,std,0,False,1,955,2,51.099,3.235,-0.08,-0.055,-0.019
+ETHUSDT,5min,2nd half,std,0,False,2,956,1,49.895,3.234,-0.102,-0.077,-0.042
+ETHUSDT,5min,2nd half,std,0,False,3,956,1,49.686,3.234,-0.106,-0.081,-0.046
+ETHUSDT,5min,2nd half,std,0,False,5,956,1,52.406,3.23,-0.057,-0.03,0.006
+ETHUSDT,5min,2nd half,std,0,True,1,450,0,53.333,4.704,-0.04,-0.013,0.024
+ETHUSDT,5min,2nd half,std,0,True,2,450,0,50.222,4.714,-0.096,-0.071,-0.036
+ETHUSDT,5min,2nd half,std,0,True,3,449,1,51.002,4.718,-0.082,-0.056,-0.021
+ETHUSDT,5min,2nd half,std,0,True,5,450,0,53.333,4.704,-0.04,-0.013,0.024
+ETHUSDT,5min,2nd half,std,1,False,1,2843,8,49.244,1.875,-0.114,-0.089,-0.055
+ETHUSDT,5min,2nd half,std,1,False,2,2849,2,49.842,1.873,-0.103,-0.078,-0.043
+ETHUSDT,5min,2nd half,std,1,False,3,2847,3,49.28,1.874,-0.113,-0.088,-0.054
+ETHUSDT,5min,2nd half,std,1,False,5,2846,4,50.878,1.874,-0.084,-0.059,-0.023
+ETHUSDT,5min,2nd half,std,1,True,1,1466,3,49.523,2.612,-0.109,-0.084,-0.049
+ETHUSDT,5min,2nd half,std,1,True,2,1469,0,50.851,2.609,-0.085,-0.059,-0.024
+ETHUSDT,5min,2nd half,std,1,True,3,1465,3,51.604,2.611,-0.071,-0.045,-0.009
+ETHUSDT,5min,2nd half,std,1,True,5,1466,2,52.115,2.609,-0.062,-0.036,0.001
+ETHUSDT,5min,2nd half,std,2,False,1,4632,17,49.115,1.469,-0.116,-0.091,-0.057
+ETHUSDT,5min,2nd half,std,2,False,2,4641,8,49.946,1.468,-0.101,-0.076,-0.041
+ETHUSDT,5min,2nd half,std,2,False,3,4642,7,50.345,1.468,-0.094,-0.069,-0.033
+ETHUSDT,5min,2nd half,std,2,False,5,4639,9,50.722,1.468,-0.087,-0.062,-0.026
+ETHUSDT,5min,2nd half,std,2,True,1,2763,8,49.294,1.902,-0.113,-0.088,-0.054
+ETHUSDT,5min,2nd half,std,2,True,2,2769,2,50.885,1.9,-0.084,-0.059,-0.023
+ETHUSDT,5min,2nd half,std,2,True,3,2765,5,51.971,1.9,-0.065,-0.039,-0.002
+ETHUSDT,5min,2nd half,std,2,True,5,2764,6,51.881,1.901,-0.066,-0.04,-0.004
+ETHUSDT,5min,2nd half,fast,0,False,1,711,0,49.508,3.75,-0.109,-0.084,-0.049
+ETHUSDT,5min,2nd half,fast,0,False,2,710,1,47.324,3.748,-0.148,-0.125,-0.091
+ETHUSDT,5min,2nd half,fast,0,False,3,709,1,48.237,3.753,-0.132,-0.108,-0.074
+ETHUSDT,5min,2nd half,fast,0,False,5,710,0,48.592,3.751,-0.125,-0.101,-0.067
+ETHUSDT,5min,2nd half,fast,0,True,1,320,0,52.188,5.585,-0.061,-0.035,0.002
+ETHUSDT,5min,2nd half,fast,0,True,2,319,1,50.47,5.599,-0.092,-0.066,-0.031
+ETHUSDT,5min,2nd half,fast,0,True,3,318,1,49.057,5.607,-0.117,-0.092,-0.058
+ETHUSDT,5min,2nd half,fast,0,True,5,319,0,47.962,5.594,-0.137,-0.113,-0.079
+ETHUSDT,5min,2nd half,fast,1,False,1,3145,9,49.189,1.783,-0.115,-0.09,-0.056
+ETHUSDT,5min,2nd half,fast,1,False,2,3146,8,47.139,1.78,-0.151,-0.128,-0.095
+ETHUSDT,5min,2nd half,fast,1,False,3,3148,5,47.363,1.78,-0.147,-0.124,-0.091
+ETHUSDT,5min,2nd half,fast,1,False,5,3147,5,47.537,1.78,-0.144,-0.121,-0.087
+ETHUSDT,5min,2nd half,fast,1,True,1,1269,5,51.537,2.806,-0.072,-0.047,-0.01
+ETHUSDT,5min,2nd half,fast,1,True,2,1272,2,48.664,2.803,-0.124,-0.1,-0.066
+ETHUSDT,5min,2nd half,fast,1,True,3,1268,5,49.054,2.808,-0.117,-0.093,-0.058
+ETHUSDT,5min,2nd half,fast,1,True,5,1271,2,49.331,2.805,-0.112,-0.087,-0.053
+ETHUSDT,5min,2nd half,fast,2,False,1,5509,20,49.083,1.347,-0.117,-0.092,-0.058
+ETHUSDT,5min,2nd half,fast,2,False,2,5518,11,47.336,1.344,-0.148,-0.124,-0.091
+ETHUSDT,5min,2nd half,fast,2,False,3,5523,5,47.619,1.344,-0.143,-0.119,-0.086
+ETHUSDT,5min,2nd half,fast,2,False,5,5519,8,47.509,1.344,-0.145,-0.121,-0.088
+ETHUSDT,5min,2nd half,fast,2,True,1,2502,10,51.039,1.999,-0.081,-0.056,-0.02
+ETHUSDT,5min,2nd half,fast,2,True,2,2508,4,49.482,1.997,-0.109,-0.085,-0.05
+ETHUSDT,5min,2nd half,fast,2,True,3,2506,5,49.681,1.998,-0.106,-0.081,-0.046
+ETHUSDT,5min,2nd half,fast,2,True,5,2508,3,49.522,1.997,-0.109,-0.084,-0.049
+ETHUSDT,5min,2nd half,baseline_call,-1,False,1,26275,76,49.587,0.617,-0.107,-0.083,-0.048
+ETHUSDT,5min,2nd half,baseline_call,-1,False,2,26312,38,49.35,0.616,-0.112,-0.087,-0.052
+ETHUSDT,5min,2nd half,baseline_call,-1,False,3,26310,39,49.263,0.616,-0.113,-0.089,-0.054
+ETHUSDT,5min,2nd half,baseline_call,-1,False,5,26320,27,49.548,0.616,-0.108,-0.083,-0.049
+EURUSDT,1min,all,std,0,False,1,3430,2825,32.682,1.602,-0.412,-0.395,-0.373
+EURUSDT,1min,all,std,0,False,2,3934,2321,36.045,1.531,-0.351,-0.333,-0.308
+EURUSDT,1min,all,std,0,False,3,4221,2034,38.853,1.5,-0.301,-0.281,-0.254
+EURUSDT,1min,all,std,0,False,5,4549,1706,41.174,1.459,-0.259,-0.238,-0.209
+EURUSDT,1min,all,std,0,True,1,2338,1935,33.148,1.947,-0.403,-0.387,-0.364
+EURUSDT,1min,all,std,0,True,2,2692,1581,36.776,1.859,-0.338,-0.32,-0.294
+EURUSDT,1min,all,std,0,True,3,2902,1371,38.525,1.807,-0.307,-0.287,-0.26
+EURUSDT,1min,all,std,0,True,5,3092,1181,41.203,1.77,-0.258,-0.238,-0.209
+EURUSDT,1min,all,std,1,False,1,10754,8780,35.215,0.921,-0.366,-0.349,-0.324
+EURUSDT,1min,all,std,1,False,2,12348,7186,37.747,0.872,-0.321,-0.302,-0.275
+EURUSDT,1min,all,std,1,False,3,13168,6366,38.973,0.85,-0.298,-0.279,-0.252
+EURUSDT,1min,all,std,1,False,5,14149,5385,41.197,0.828,-0.258,-0.238,-0.209
+EURUSDT,1min,all,std,1,True,1,6847,5488,36.658,1.165,-0.34,-0.322,-0.296
+EURUSDT,1min,all,std,1,True,2,7825,4510,39.284,1.104,-0.293,-0.273,-0.246
+EURUSDT,1min,all,std,1,True,3,8336,3999,40.055,1.073,-0.279,-0.259,-0.231
+EURUSDT,1min,all,std,1,True,5,8965,3370,42.387,1.044,-0.237,-0.216,-0.186
+EURUSDT,1min,all,std,2,False,1,17960,15194,36.932,0.72,-0.335,-0.317,-0.291
+EURUSDT,1min,all,std,2,False,2,20718,12436,39.372,0.679,-0.291,-0.272,-0.244
+EURUSDT,1min,all,std,2,False,3,22139,11014,40.566,0.66,-0.27,-0.25,-0.221
+EURUSDT,1min,all,std,2,False,5,23817,9336,42.617,0.641,-0.233,-0.212,-0.182
+EURUSDT,1min,all,std,2,True,1,12026,10033,39.132,0.89,-0.296,-0.276,-0.249
+EURUSDT,1min,all,std,2,True,2,13870,8189,41.478,0.837,-0.253,-0.233,-0.204
+EURUSDT,1min,all,std,2,True,3,14793,7265,42.128,0.812,-0.242,-0.221,-0.191
+EURUSDT,1min,all,std,2,True,5,15903,6155,44.168,0.788,-0.205,-0.183,-0.152
+EURUSDT,1min,all,fast,0,False,1,3370,3328,37.478,1.668,-0.325,-0.307,-0.28
+EURUSDT,1min,all,fast,0,False,2,3896,2802,40.837,1.575,-0.265,-0.245,-0.216
+EURUSDT,1min,all,fast,0,False,3,4202,2496,41.504,1.52,-0.253,-0.232,-0.203
+EURUSDT,1min,all,fast,0,False,5,4648,2050,41.91,1.447,-0.246,-0.225,-0.195
+EURUSDT,1min,all,fast,0,True,1,913,780,44.907,3.292,-0.192,-0.169,-0.138
+EURUSDT,1min,all,fast,0,True,2,1089,604,45.638,3.019,-0.179,-0.156,-0.124
+EURUSDT,1min,all,fast,0,True,3,1170,523,46.923,2.918,-0.155,-0.132,-0.099
+EURUSDT,1min,all,fast,0,True,5,1289,404,48.565,2.784,-0.126,-0.102,-0.068
+EURUSDT,1min,all,fast,1,False,1,12475,11575,41.772,0.883,-0.248,-0.227,-0.198
+EURUSDT,1min,all,fast,1,False,2,14548,9502,43.216,0.821,-0.222,-0.201,-0.17
+EURUSDT,1min,all,fast,1,False,3,15672,8378,43.957,0.793,-0.209,-0.187,-0.156
+EURUSDT,1min,all,fast,1,False,5,17101,6949,44.775,0.761,-0.194,-0.172,-0.14
+EURUSDT,1min,all,fast,1,True,1,2978,2452,49.093,1.832,-0.116,-0.092,-0.057
+EURUSDT,1min,all,fast,1,True,2,3517,1913,48.166,1.685,-0.133,-0.109,-0.075
+EURUSDT,1min,all,fast,1,True,3,3784,1646,49.313,1.625,-0.112,-0.088,-0.053
+EURUSDT,1min,all,fast,1,True,5,4085,1345,50.037,1.565,-0.099,-0.074,-0.039
+EURUSDT,1min,all,fast,2,False,1,22385,20849,43.203,0.662,-0.222,-0.201,-0.171
+EURUSDT,1min,all,fast,2,False,2,26150,17084,44.111,0.614,-0.206,-0.184,-0.153
+EURUSDT,1min,all,fast,2,False,3,28325,14909,44.639,0.591,-0.196,-0.174,-0.143
+EURUSDT,1min,all,fast,2,False,5,30739,12495,45.359,0.568,-0.184,-0.161,-0.129
+EURUSDT,1min,all,fast,2,True,1,5827,4658,50.215,1.31,-0.096,-0.071,-0.036
+EURUSDT,1min,all,fast,2,True,2,6829,3656,49.758,1.21,-0.104,-0.079,-0.045
+EURUSDT,1min,all,fast,2,True,3,7338,3147,49.605,1.167,-0.107,-0.082,-0.048
+EURUSDT,1min,all,fast,2,True,5,7936,2549,50.202,1.123,-0.096,-0.071,-0.036
+EURUSDT,1min,all,baseline_call,-1,False,1,123554,139965,49.926,0.284,-0.101,-0.076,-0.041
+EURUSDT,1min,all,baseline_call,-1,False,2,145087,118431,49.98,0.263,-0.1,-0.075,-0.04
+EURUSDT,1min,all,baseline_call,-1,False,3,157275,106242,49.936,0.252,-0.101,-0.076,-0.041
+EURUSDT,1min,all,baseline_call,-1,False,5,172142,91373,49.79,0.241,-0.104,-0.079,-0.044
+EURUSDT,1min,1st half,std,0,False,1,1631,1396,31.576,2.302,-0.432,-0.416,-0.394
+EURUSDT,1min,1st half,std,0,False,2,1893,1134,35.605,2.201,-0.359,-0.341,-0.316
+EURUSDT,1min,1st half,std,0,False,3,2040,987,39.167,2.161,-0.295,-0.275,-0.248
+EURUSDT,1min,1st half,std,0,False,5,2163,864,41.1,2.116,-0.26,-0.24,-0.211
+EURUSDT,1min,1st half,std,0,True,1,1110,952,31.261,2.783,-0.437,-0.422,-0.4
+EURUSDT,1min,1st half,std,0,True,2,1300,762,35.769,2.659,-0.356,-0.338,-0.313
+EURUSDT,1min,1st half,std,0,True,3,1405,657,38.149,2.592,-0.313,-0.294,-0.268
+EURUSDT,1min,1st half,std,0,True,5,1459,603,40.713,2.572,-0.267,-0.247,-0.218
+EURUSDT,1min,1st half,std,1,False,1,5011,4251,34.664,1.345,-0.376,-0.359,-0.334
+EURUSDT,1min,1st half,std,1,False,2,5809,3453,37.855,1.273,-0.319,-0.3,-0.273
+EURUSDT,1min,1st half,std,1,False,3,6197,3065,39.648,1.243,-0.286,-0.267,-0.239
+EURUSDT,1min,1st half,std,1,False,5,6655,2607,41.983,1.21,-0.244,-0.223,-0.194
+EURUSDT,1min,1st half,std,1,True,1,3208,2660,35.63,1.691,-0.359,-0.341,-0.316
+EURUSDT,1min,1st half,std,1,True,2,3698,2170,38.751,1.602,-0.302,-0.283,-0.256
+EURUSDT,1min,1st half,std,1,True,3,3941,1927,40.218,1.562,-0.276,-0.256,-0.228
+EURUSDT,1min,1st half,std,1,True,5,4205,1663,42.663,1.525,-0.232,-0.211,-0.181
+EURUSDT,1min,1st half,std,2,False,1,8388,7374,36.195,1.049,-0.348,-0.33,-0.305
+EURUSDT,1min,1st half,std,2,False,2,9770,5992,39.365,0.989,-0.291,-0.272,-0.244
+EURUSDT,1min,1st half,std,2,False,3,10430,5332,40.825,0.963,-0.265,-0.245,-0.216
+EURUSDT,1min,1st half,std,2,False,5,11225,4537,43.403,0.936,-0.219,-0.197,-0.167
+EURUSDT,1min,1st half,std,2,True,1,5656,4881,37.871,1.29,-0.318,-0.299,-0.273
+EURUSDT,1min,1st half,std,2,True,2,6570,3967,41.005,1.214,-0.262,-0.241,-0.213
+EURUSDT,1min,1st half,std,2,True,3,6983,3554,42.088,1.182,-0.242,-0.221,-0.192
+EURUSDT,1min,1st half,std,2,True,5,7456,3081,44.675,1.152,-0.196,-0.174,-0.142
+EURUSDT,1min,1st half,fast,0,False,1,1481,1649,37.745,2.519,-0.321,-0.302,-0.275
+EURUSDT,1min,1st half,fast,0,False,2,1754,1376,41.049,2.349,-0.261,-0.241,-0.212
+EURUSDT,1min,1st half,fast,0,False,3,1915,1215,41.671,2.253,-0.25,-0.229,-0.2
+EURUSDT,1min,1st half,fast,0,False,5,2119,1011,42.331,2.147,-0.238,-0.217,-0.187
+EURUSDT,1min,1st half,fast,0,True,1,441,381,43.084,4.716,-0.224,-0.203,-0.173
+EURUSDT,1min,1st half,fast,0,True,2,521,301,43.954,4.349,-0.209,-0.187,-0.156
+EURUSDT,1min,1st half,fast,0,True,3,562,260,45.196,4.199,-0.186,-0.164,-0.132
+EURUSDT,1min,1st half,fast,0,True,5,609,213,48.604,4.051,-0.125,-0.101,-0.067
+EURUSDT,1min,1st half,fast,1,False,1,5758,5647,42.862,1.304,-0.228,-0.207,-0.177
+EURUSDT,1min,1st half,fast,1,False,2,6773,4632,44.161,1.207,-0.205,-0.183,-0.152
+EURUSDT,1min,1st half,fast,1,False,3,7297,4108,44.799,1.164,-0.194,-0.171,-0.14
+EURUSDT,1min,1st half,fast,1,False,5,8008,3396,45.529,1.113,-0.18,-0.158,-0.126
+EURUSDT,1min,1st half,fast,1,True,1,1363,1204,50.11,2.709,-0.098,-0.073,-0.038
+EURUSDT,1min,1st half,fast,1,True,2,1621,946,49.291,2.484,-0.113,-0.088,-0.054
+EURUSDT,1min,1st half,fast,1,True,3,1744,823,49.255,2.394,-0.113,-0.089,-0.054
+EURUSDT,1min,1st half,fast,1,True,5,1922,645,51.249,2.28,-0.078,-0.052,-0.016
+EURUSDT,1min,1st half,fast,2,False,1,10610,10273,44.147,0.964,-0.205,-0.183,-0.152
+EURUSDT,1min,1st half,fast,2,False,2,12460,8423,44.695,0.891,-0.195,-0.173,-0.142
+EURUSDT,1min,1st half,fast,2,False,3,13563,7320,45.351,0.855,-0.184,-0.161,-0.129
+EURUSDT,1min,1st half,fast,2,False,5,14671,6211,45.832,0.823,-0.175,-0.152,-0.12
+EURUSDT,1min,1st half,fast,2,True,1,2705,2266,50.943,1.922,-0.083,-0.058,-0.022
+EURUSDT,1min,1st half,fast,2,True,2,3178,1793,49.969,1.774,-0.101,-0.076,-0.041
+EURUSDT,1min,1st half,fast,2,True,3,3428,1543,49.708,1.708,-0.105,-0.08,-0.046
+EURUSDT,1min,1st half,fast,2,True,5,3754,1217,50.373,1.632,-0.093,-0.068,-0.033
+EURUSDT,1min,1st half,baseline_call,-1,False,1,59398,72361,49.928,0.41,-0.101,-0.076,-0.041
+EURUSDT,1min,1st half,baseline_call,-1,False,2,69825,61933,50.012,0.378,-0.1,-0.075,-0.04
+EURUSDT,1min,1st half,baseline_call,-1,False,3,75699,56058,49.964,0.363,-0.101,-0.076,-0.041
+EURUSDT,1min,1st half,baseline_call,-1,False,5,83426,48329,49.969,0.346,-0.101,-0.076,-0.041
+EURUSDT,1min,2nd half,std,0,False,1,1799,1429,33.685,2.229,-0.394,-0.377,-0.353
+EURUSDT,1min,2nd half,std,0,False,2,2041,1187,36.453,2.131,-0.344,-0.326,-0.3
+EURUSDT,1min,2nd half,std,0,False,3,2181,1047,38.56,2.084,-0.306,-0.287,-0.26
+EURUSDT,1min,2nd half,std,0,False,5,2386,842,41.241,2.016,-0.258,-0.237,-0.208
+EURUSDT,1min,2nd half,std,0,True,1,1228,983,34.853,2.72,-0.373,-0.355,-0.331
+EURUSDT,1min,2nd half,std,0,True,2,1392,819,37.716,2.598,-0.321,-0.302,-0.276
+EURUSDT,1min,2nd half,std,0,True,3,1497,714,38.878,2.52,-0.3,-0.281,-0.254
+EURUSDT,1min,2nd half,std,0,True,5,1633,578,41.641,2.44,-0.25,-0.23,-0.2
+EURUSDT,1min,2nd half,std,1,False,1,5740,4529,35.662,1.264,-0.358,-0.34,-0.315
+EURUSDT,1min,2nd half,std,1,False,2,6537,3732,37.632,1.198,-0.323,-0.304,-0.277
+EURUSDT,1min,2nd half,std,1,False,3,6969,3300,38.356,1.165,-0.31,-0.29,-0.264
+EURUSDT,1min,2nd half,std,1,False,5,7492,2777,40.497,1.134,-0.271,-0.251,-0.222
+EURUSDT,1min,2nd half,std,1,True,1,3636,2828,37.514,1.606,-0.325,-0.306,-0.28
+EURUSDT,1min,2nd half,std,1,True,2,4125,2339,39.733,1.524,-0.285,-0.265,-0.237
+EURUSDT,1min,2nd half,std,1,True,3,4393,2071,39.882,1.478,-0.282,-0.262,-0.234
+EURUSDT,1min,2nd half,std,1,True,5,4758,1706,42.14,1.432,-0.241,-0.22,-0.191
+EURUSDT,1min,2nd half,std,2,False,1,9569,7820,37.559,0.99,-0.324,-0.305,-0.279
+EURUSDT,1min,2nd half,std,2,False,2,10946,6443,39.366,0.934,-0.291,-0.272,-0.244
+EURUSDT,1min,2nd half,std,2,False,3,11707,5681,40.326,0.907,-0.274,-0.254,-0.226
+EURUSDT,1min,2nd half,std,2,False,5,12590,4798,41.914,0.879,-0.246,-0.225,-0.195
+EURUSDT,1min,2nd half,std,2,True,1,6367,5152,40.223,1.229,-0.276,-0.256,-0.228
+EURUSDT,1min,2nd half,std,2,True,2,7298,4221,41.888,1.155,-0.246,-0.225,-0.196
+EURUSDT,1min,2nd half,std,2,True,3,7808,3710,42.149,1.118,-0.241,-0.22,-0.191
+EURUSDT,1min,2nd half,std,2,True,5,8445,3073,43.718,1.08,-0.213,-0.191,-0.161
+EURUSDT,1min,2nd half,fast,0,False,1,1888,1678,37.288,2.226,-0.329,-0.31,-0.284
+EURUSDT,1min,2nd half,fast,0,False,2,2140,1426,40.654,2.124,-0.268,-0.248,-0.219
+EURUSDT,1min,2nd half,fast,0,False,3,2285,1281,41.4,2.061,-0.255,-0.234,-0.205
+EURUSDT,1min,2nd half,fast,0,False,5,2527,1039,41.551,1.961,-0.252,-0.231,-0.202
+EURUSDT,1min,2nd half,fast,0,True,1,472,399,46.61,4.592,-0.161,-0.138,-0.105
+EURUSDT,1min,2nd half,fast,0,True,2,568,303,47.183,4.189,-0.151,-0.127,-0.094
+EURUSDT,1min,2nd half,fast,0,True,3,608,263,48.52,4.054,-0.127,-0.102,-0.068
+EURUSDT,1min,2nd half,fast,0,True,5,680,191,48.529,3.833,-0.126,-0.102,-0.068
+EURUSDT,1min,2nd half,fast,1,False,1,6716,5926,40.843,1.2,-0.265,-0.244,-0.216
+EURUSDT,1min,2nd half,fast,1,False,2,7773,4869,42.39,1.121,-0.237,-0.216,-0.186
+EURUSDT,1min,2nd half,fast,1,False,3,8373,4269,43.234,1.083,-0.222,-0.2,-0.17
+EURUSDT,1min,2nd half,fast,1,False,5,9089,3553,44.108,1.042,-0.206,-0.184,-0.153
+EURUSDT,1min,2nd half,fast,1,True,1,1615,1247,48.235,2.487,-0.132,-0.108,-0.074
+EURUSDT,1min,2nd half,fast,1,True,2,1896,966,47.205,2.293,-0.15,-0.127,-0.094
+EURUSDT,1min,2nd half,fast,1,True,3,2040,822,49.363,2.214,-0.111,-0.087,-0.052
+EURUSDT,1min,2nd half,fast,1,True,5,2162,700,48.982,2.15,-0.118,-0.094,-0.06
+EURUSDT,1min,2nd half,fast,2,False,1,11774,10573,42.356,0.911,-0.238,-0.216,-0.187
+EURUSDT,1min,2nd half,fast,2,False,2,13687,8660,43.582,0.848,-0.216,-0.194,-0.163
+EURUSDT,1min,2nd half,fast,2,False,3,14759,7588,43.993,0.817,-0.208,-0.186,-0.155
+EURUSDT,1min,2nd half,fast,2,False,5,16063,6284,44.929,0.785,-0.191,-0.169,-0.137
+EURUSDT,1min,2nd half,fast,2,True,1,3123,2391,49.568,1.789,-0.108,-0.083,-0.048
+EURUSDT,1min,2nd half,fast,2,True,2,3652,1862,49.562,1.655,-0.108,-0.083,-0.048
+EURUSDT,1min,2nd half,fast,2,True,3,3911,1603,49.501,1.599,-0.109,-0.084,-0.05
+EURUSDT,1min,2nd half,fast,2,True,5,4182,1332,50.048,1.546,-0.099,-0.074,-0.039
+EURUSDT,1min,2nd half,baseline_call,-1,False,1,64155,67604,49.923,0.395,-0.101,-0.076,-0.041
+EURUSDT,1min,2nd half,baseline_call,-1,False,2,75261,56497,49.949,0.365,-0.101,-0.076,-0.041
+EURUSDT,1min,2nd half,baseline_call,-1,False,3,81576,50181,49.911,0.35,-0.102,-0.077,-0.042
+EURUSDT,1min,2nd half,baseline_call,-1,False,5,88711,43044,49.623,0.336,-0.107,-0.082,-0.047
+EURUSDT,5min,all,std,0,False,1,1172,560,41.724,2.881,-0.249,-0.228,-0.199
+EURUSDT,5min,all,std,0,False,2,1293,439,44.934,2.767,-0.191,-0.169,-0.137
+EURUSDT,5min,all,std,0,False,3,1335,397,43.521,2.714,-0.217,-0.195,-0.164
+EURUSDT,5min,all,std,0,False,5,1432,300,45.461,2.632,-0.182,-0.159,-0.127
+EURUSDT,5min,all,std,0,True,1,727,354,42.916,3.671,-0.228,-0.206,-0.176
+EURUSDT,5min,all,std,0,True,2,789,292,45.881,3.548,-0.174,-0.151,-0.119
+EURUSDT,5min,all,std,0,True,3,810,271,44.938,3.496,-0.191,-0.169,-0.137
+EURUSDT,5min,all,std,0,True,5,885,196,48.701,3.36,-0.123,-0.099,-0.065
+EURUSDT,5min,all,std,1,False,1,3410,1562,43.138,1.696,-0.224,-0.202,-0.172
+EURUSDT,5min,all,std,1,False,2,3744,1228,45.459,1.628,-0.182,-0.159,-0.127
+EURUSDT,5min,all,std,1,False,3,3914,1058,45.069,1.591,-0.189,-0.166,-0.135
+EURUSDT,5min,all,std,1,False,5,4106,865,46.444,1.557,-0.164,-0.141,-0.108
+EURUSDT,5min,all,std,1,True,1,2062,945,44.762,2.19,-0.194,-0.172,-0.141
+EURUSDT,5min,all,std,1,True,2,2252,755,46.181,2.101,-0.169,-0.146,-0.113
+EURUSDT,5min,all,std,1,True,3,2350,657,46.043,2.056,-0.171,-0.148,-0.116
+EURUSDT,5min,all,std,1,True,5,2470,536,48.381,2.011,-0.129,-0.105,-0.071
+EURUSDT,5min,all,std,2,False,1,5455,2533,43.666,1.343,-0.214,-0.192,-0.162
+EURUSDT,5min,all,std,2,False,2,6034,1954,45.708,1.283,-0.177,-0.154,-0.122
+EURUSDT,5min,all,std,2,False,3,6249,1739,46.183,1.261,-0.169,-0.146,-0.113
+EURUSDT,5min,all,std,2,False,5,6623,1364,47.35,1.227,-0.148,-0.124,-0.091
+EURUSDT,5min,all,std,2,True,1,3507,1645,45.309,1.681,-0.184,-0.162,-0.13
+EURUSDT,5min,all,std,2,True,2,3879,1273,46.713,1.602,-0.159,-0.136,-0.103
+EURUSDT,5min,all,std,2,True,3,4038,1114,47.35,1.571,-0.148,-0.124,-0.091
+EURUSDT,5min,all,std,2,True,5,4259,892,49.049,1.532,-0.117,-0.093,-0.058
+EURUSDT,5min,all,fast,0,False,1,847,380,45.455,3.422,-0.182,-0.159,-0.127
+EURUSDT,5min,all,fast,0,False,2,916,311,45.852,3.293,-0.175,-0.152,-0.12
+EURUSDT,5min,all,fast,0,False,3,965,262,43.834,3.195,-0.211,-0.189,-0.158
+EURUSDT,5min,all,fast,0,False,5,996,231,47.289,3.164,-0.149,-0.125,-0.092
+EURUSDT,5min,all,fast,0,True,1,280,118,47.857,5.971,-0.139,-0.115,-0.081
+EURUSDT,5min,all,fast,0,True,2,307,91,51.792,5.704,-0.068,-0.042,-0.006
+EURUSDT,5min,all,fast,0,True,3,325,73,46.462,5.533,-0.164,-0.14,-0.108
+EURUSDT,5min,all,fast,0,True,5,335,63,47.761,5.458,-0.14,-0.116,-0.083
+EURUSDT,5min,all,fast,1,False,1,3716,1624,47.228,1.638,-0.15,-0.126,-0.093
+EURUSDT,5min,all,fast,1,False,2,4017,1323,46.602,1.574,-0.161,-0.138,-0.105
+EURUSDT,5min,all,fast,1,False,3,4209,1131,46.519,1.538,-0.163,-0.139,-0.107
+EURUSDT,5min,all,fast,1,False,5,4410,930,46.735,1.503,-0.159,-0.135,-0.103
+EURUSDT,5min,all,fast,1,True,1,1093,454,48.673,3.024,-0.124,-0.1,-0.065
+EURUSDT,5min,all,fast,1,True,2,1198,349,50.334,2.889,-0.094,-0.069,-0.034
+EURUSDT,5min,all,fast,1,True,3,1258,289,47.059,2.815,-0.153,-0.129,-0.096
+EURUSDT,5min,all,fast,1,True,5,1319,228,47.384,2.75,-0.147,-0.123,-0.09
+EURUSDT,5min,all,fast,2,False,1,6901,3158,47.008,1.202,-0.154,-0.13,-0.097
+EURUSDT,5min,all,fast,2,False,2,7531,2527,47.006,1.15,-0.154,-0.13,-0.097
+EURUSDT,5min,all,fast,2,False,3,7875,2183,46.679,1.124,-0.16,-0.136,-0.104
+EURUSDT,5min,all,fast,2,False,5,8308,1749,46.485,1.094,-0.163,-0.14,-0.107
+EURUSDT,5min,all,fast,2,True,1,2293,953,50.414,2.088,-0.093,-0.067,-0.032
+EURUSDT,5min,all,fast,2,True,2,2513,733,50.696,1.995,-0.087,-0.062,-0.027
+EURUSDT,5min,all,fast,2,True,3,2652,594,48.341,1.941,-0.13,-0.106,-0.072
+EURUSDT,5min,all,fast,2,True,5,2780,466,49.101,1.896,-0.116,-0.092,-0.057
+EURUSDT,5min,all,baseline_call,-1,False,1,34615,18088,49.788,0.537,-0.104,-0.079,-0.044
+EURUSDT,5min,all,baseline_call,-1,False,2,38190,14512,49.563,0.512,-0.108,-0.083,-0.048
+EURUSDT,5min,all,baseline_call,-1,False,3,40195,12506,49.509,0.499,-0.109,-0.084,-0.049
+EURUSDT,5min,all,baseline_call,-1,False,5,42567,10132,49.369,0.485,-0.111,-0.087,-0.052
+EURUSDT,5min,1st half,std,0,False,1,574,281,43.902,4.143,-0.21,-0.188,-0.157
+EURUSDT,5min,1st half,std,0,False,2,619,236,45.396,4.002,-0.183,-0.16,-0.128
+EURUSDT,5min,1st half,std,0,False,3,651,204,43.932,3.89,-0.209,-0.187,-0.156
+EURUSDT,5min,1st half,std,0,False,5,699,156,47.353,3.777,-0.148,-0.124,-0.091
+EURUSDT,5min,1st half,std,0,True,1,363,178,46.006,5.232,-0.172,-0.149,-0.117
+EURUSDT,5min,1st half,std,0,True,2,395,146,44.304,4.999,-0.203,-0.18,-0.149
+EURUSDT,5min,1st half,std,0,True,3,400,141,44.0,4.964,-0.208,-0.186,-0.155
+EURUSDT,5min,1st half,std,0,True,5,435,106,50.115,4.795,-0.098,-0.073,-0.038
+EURUSDT,5min,1st half,std,1,False,1,1633,762,43.417,2.453,-0.218,-0.197,-0.166
+EURUSDT,5min,1st half,std,1,False,2,1788,607,45.022,2.353,-0.19,-0.167,-0.136
+EURUSDT,5min,1st half,std,1,False,3,1876,519,44.67,2.296,-0.196,-0.174,-0.142
+EURUSDT,5min,1st half,std,1,False,5,1951,444,46.489,2.258,-0.163,-0.14,-0.107
+EURUSDT,5min,1st half,std,1,True,1,988,457,46.053,3.171,-0.171,-0.148,-0.116
+EURUSDT,5min,1st half,std,1,True,2,1088,357,45.404,3.019,-0.183,-0.16,-0.128
+EURUSDT,5min,1st half,std,1,True,3,1128,317,45.39,2.965,-0.183,-0.16,-0.129
+EURUSDT,5min,1st half,std,1,True,5,1169,276,48.589,2.924,-0.125,-0.101,-0.067
+EURUSDT,5min,1st half,std,2,False,1,2627,1272,43.928,1.937,-0.209,-0.187,-0.157
+EURUSDT,5min,1st half,std,2,False,2,2931,968,45.65,1.84,-0.178,-0.155,-0.124
+EURUSDT,5min,1st half,std,2,False,3,3019,880,46.207,1.815,-0.168,-0.145,-0.113
+EURUSDT,5min,1st half,std,2,False,5,3195,704,47.199,1.766,-0.15,-0.127,-0.094
+EURUSDT,5min,1st half,std,2,True,1,1698,820,45.642,2.418,-0.178,-0.156,-0.124
+EURUSDT,5min,1st half,std,2,True,2,1907,611,46.356,2.284,-0.166,-0.142,-0.11
+EURUSDT,5min,1st half,std,2,True,3,1965,553,46.921,2.252,-0.155,-0.132,-0.099
+EURUSDT,5min,1st half,std,2,True,5,2061,457,48.957,2.202,-0.119,-0.094,-0.06
+EURUSDT,5min,1st half,fast,0,False,1,417,188,42.206,4.837,-0.24,-0.219,-0.19
+EURUSDT,5min,1st half,fast,0,False,2,447,158,45.19,4.708,-0.187,-0.164,-0.132
+EURUSDT,5min,1st half,fast,0,False,3,472,133,42.373,4.549,-0.237,-0.216,-0.186
+EURUSDT,5min,1st half,fast,0,False,5,484,121,47.521,4.54,-0.145,-0.121,-0.088
+EURUSDT,5min,1st half,fast,0,True,1,129,58,43.411,8.728,-0.219,-0.197,-0.167
+EURUSDT,5min,1st half,fast,0,True,2,138,49,49.275,8.512,-0.113,-0.088,-0.054
+EURUSDT,5min,1st half,fast,0,True,3,147,40,41.497,8.128,-0.253,-0.232,-0.203
+EURUSDT,5min,1st half,fast,0,True,5,150,37,48.0,8.158,-0.136,-0.112,-0.078
+EURUSDT,5min,1st half,fast,1,False,1,1773,840,45.798,2.367,-0.176,-0.153,-0.121
+EURUSDT,5min,1st half,fast,1,False,2,1951,662,45.976,2.257,-0.172,-0.149,-0.117
+EURUSDT,5min,1st half,fast,1,False,3,2027,586,45.338,2.211,-0.184,-0.161,-0.13
+EURUSDT,5min,1st half,fast,1,False,5,2130,482,46.291,2.161,-0.167,-0.144,-0.111
+EURUSDT,5min,1st half,fast,1,True,1,510,222,49.02,4.427,-0.118,-0.093,-0.059
+EURUSDT,5min,1st half,fast,1,True,2,556,176,50.719,4.241,-0.087,-0.062,-0.026
+EURUSDT,5min,1st half,fast,1,True,3,589,143,46.689,4.111,-0.16,-0.136,-0.104
+EURUSDT,5min,1st half,fast,1,True,5,609,122,48.768,4.051,-0.122,-0.098,-0.064
+EURUSDT,5min,1st half,fast,2,False,1,3315,1663,45.37,1.729,-0.183,-0.161,-0.129
+EURUSDT,5min,1st half,fast,2,False,2,3653,1325,46.893,1.651,-0.156,-0.132,-0.1
+EURUSDT,5min,1st half,fast,2,False,3,3823,1155,46.037,1.612,-0.171,-0.148,-0.116
+EURUSDT,5min,1st half,fast,2,False,5,4052,925,46.397,1.567,-0.165,-0.142,-0.109
+EURUSDT,5min,1st half,fast,2,True,1,1086,478,50.46,3.034,-0.092,-0.066,-0.031
+EURUSDT,5min,1st half,fast,2,True,2,1183,381,51.479,2.906,-0.073,-0.048,-0.012
+EURUSDT,5min,1st half,fast,2,True,3,1256,308,48.408,2.82,-0.129,-0.104,-0.071
+EURUSDT,5min,1st half,fast,2,True,5,1325,238,50.566,2.747,-0.09,-0.065,-0.029
+EURUSDT,5min,1st half,baseline_call,-1,False,1,16724,9627,49.952,0.773,-0.101,-0.076,-0.041
+EURUSDT,5min,1st half,baseline_call,-1,False,2,18530,7820,49.746,0.735,-0.105,-0.08,-0.045
+EURUSDT,5min,1st half,baseline_call,-1,False,3,19570,6779,49.555,0.715,-0.108,-0.083,-0.049
+EURUSDT,5min,1st half,baseline_call,-1,False,5,20830,5517,49.51,0.693,-0.109,-0.084,-0.049
+EURUSDT,5min,2nd half,std,0,False,1,598,279,39.465,3.998,-0.29,-0.27,-0.242
+EURUSDT,5min,2nd half,std,0,False,2,674,203,44.362,3.827,-0.201,-0.179,-0.148
+EURUSDT,5min,2nd half,std,0,False,3,683,194,43.192,3.791,-0.223,-0.201,-0.171
+EURUSDT,5min,2nd half,std,0,False,5,734,143,43.733,3.662,-0.213,-0.191,-0.16
+EURUSDT,5min,2nd half,std,0,True,1,366,174,39.891,5.119,-0.282,-0.262,-0.234
+EURUSDT,5min,2nd half,std,0,True,2,396,144,47.475,5.019,-0.145,-0.122,-0.088
+EURUSDT,5min,2nd half,std,0,True,3,413,127,46.005,4.905,-0.172,-0.149,-0.117
+EURUSDT,5min,2nd half,std,0,True,5,449,91,47.884,4.715,-0.138,-0.114,-0.081
+EURUSDT,5min,2nd half,std,1,False,1,1771,804,42.914,2.352,-0.228,-0.206,-0.176
+EURUSDT,5min,2nd half,std,1,False,2,1953,622,45.725,2.255,-0.177,-0.154,-0.122
+EURUSDT,5min,2nd half,std,1,False,3,2036,539,45.383,2.207,-0.183,-0.16,-0.129
+EURUSDT,5min,2nd half,std,1,False,5,2154,420,46.379,2.149,-0.165,-0.142,-0.11
+EURUSDT,5min,2nd half,std,1,True,1,1071,489,43.697,3.031,-0.213,-0.192,-0.161
+EURUSDT,5min,2nd half,std,1,True,2,1160,400,47.069,2.931,-0.153,-0.129,-0.096
+EURUSDT,5min,2nd half,std,1,True,3,1223,337,46.77,2.854,-0.158,-0.135,-0.102
+EURUSDT,5min,2nd half,std,1,True,5,1298,261,48.305,2.774,-0.131,-0.106,-0.073
+EURUSDT,5min,2nd half,std,2,False,1,2828,1267,43.529,1.865,-0.216,-0.195,-0.164
+EURUSDT,5min,2nd half,std,2,False,2,3106,989,45.782,1.788,-0.176,-0.153,-0.121
+EURUSDT,5min,2nd half,std,2,False,3,3234,861,46.259,1.754,-0.167,-0.144,-0.112
+EURUSDT,5min,2nd half,std,2,False,5,3431,663,47.595,1.705,-0.143,-0.119,-0.086
+EURUSDT,5min,2nd half,std,2,True,1,1805,826,45.042,2.342,-0.189,-0.167,-0.135
+EURUSDT,5min,2nd half,std,2,True,2,1967,664,47.077,2.251,-0.153,-0.129,-0.096
+EURUSDT,5min,2nd half,std,2,True,3,2074,557,47.878,2.194,-0.138,-0.114,-0.081
+EURUSDT,5min,2nd half,std,2,True,5,2190,440,49.224,2.137,-0.114,-0.089,-0.055
+EURUSDT,5min,2nd half,fast,0,False,1,428,190,48.131,4.83,-0.134,-0.11,-0.076
+EURUSDT,5min,2nd half,fast,0,False,2,466,152,46.567,4.621,-0.162,-0.139,-0.106
+EURUSDT,5min,2nd half,fast,0,False,3,490,128,45.102,4.496,-0.188,-0.166,-0.134
+EURUSDT,5min,2nd half,fast,0,False,5,509,109,46.562,4.422,-0.162,-0.139,-0.106
+EURUSDT,5min,2nd half,fast,0,True,1,152,60,50.658,8.11,-0.088,-0.063,-0.027
+EURUSDT,5min,2nd half,fast,0,True,2,170,42,52.353,7.661,-0.058,-0.031,0.005
+EURUSDT,5min,2nd half,fast,0,True,3,180,32,49.444,7.453,-0.11,-0.085,-0.051
+EURUSDT,5min,2nd half,fast,0,True,5,186,26,46.237,7.312,-0.168,-0.145,-0.112
+EURUSDT,5min,2nd half,fast,1,False,1,1950,787,48.564,2.264,-0.126,-0.102,-0.068
+EURUSDT,5min,2nd half,fast,1,False,2,2074,663,47.252,2.192,-0.149,-0.126,-0.093
+EURUSDT,5min,2nd half,fast,1,False,3,2191,546,47.558,2.134,-0.144,-0.12,-0.087
+EURUSDT,5min,2nd half,fast,1,False,5,2285,452,47.09,2.088,-0.152,-0.129,-0.096
+EURUSDT,5min,2nd half,fast,1,True,1,581,231,49.398,4.148,-0.111,-0.086,-0.052
+EURUSDT,5min,2nd half,fast,1,True,2,641,171,50.234,3.95,-0.096,-0.071,-0.036
+EURUSDT,5min,2nd half,fast,1,True,3,667,145,47.226,3.866,-0.15,-0.126,-0.093
+EURUSDT,5min,2nd half,fast,1,True,5,706,106,46.317,3.753,-0.166,-0.143,-0.111
+EURUSDT,5min,2nd half,fast,2,False,1,3584,1496,48.549,1.67,-0.126,-0.102,-0.068
+EURUSDT,5min,2nd half,fast,2,False,2,3880,1199,47.113,1.603,-0.152,-0.128,-0.095
+EURUSDT,5min,2nd half,fast,2,False,3,4052,1027,47.261,1.569,-0.149,-0.126,-0.093
+EURUSDT,5min,2nd half,fast,2,False,5,4254,824,46.568,1.53,-0.162,-0.138,-0.106
+EURUSDT,5min,2nd half,fast,2,True,1,1199,471,51.043,2.887,-0.081,-0.056,-0.02
+EURUSDT,5min,2nd half,fast,2,True,2,1322,348,50.227,2.75,-0.096,-0.071,-0.036
+EURUSDT,5min,2nd half,fast,2,True,3,1389,281,48.452,2.682,-0.128,-0.104,-0.07
+EURUSDT,5min,2nd half,fast,2,True,5,1445,225,48.028,2.629,-0.136,-0.111,-0.078
+EURUSDT,5min,2nd half,baseline_call,-1,False,1,17890,8461,49.637,0.748,-0.107,-0.082,-0.047
+EURUSDT,5min,2nd half,baseline_call,-1,False,2,19659,6691,49.392,0.713,-0.111,-0.086,-0.052
+EURUSDT,5min,2nd half,baseline_call,-1,False,3,20622,5727,49.467,0.696,-0.11,-0.085,-0.05
+EURUSDT,5min,2nd half,baseline_call,-1,False,5,21734,4613,49.241,0.678,-0.114,-0.089,-0.055
